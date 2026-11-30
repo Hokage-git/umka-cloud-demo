@@ -1,0 +1,3766 @@
+{
+  "museums": [
+    {
+      "name": "monitoring",
+      "type": "group",
+      "label": "Мониторинг",
+      "fields": [
+        {
+          "name": "maintenanceUntil",
+          "type": "date",
+          "label": "Обслуживание до",
+          "help": "Наследуется объектами внутри этой области"
+        }
+      ],
+      "help": "Окно обслуживания скрывает уведомления, но сохраняет инциденты в журнале"
+    },
+    {
+      "name": "name",
+      "type": "text",
+      "required": true,
+      "label": "Название",
+      "help": "Название объекта, которое отображается в CMS и используется в списках."
+    },
+    {
+      "name": "slug",
+      "type": "text",
+      "label": "Slug",
+      "help": "Стабильный технический идентификатор объекта. Используйте латинские буквы, цифры и дефис; после публикации не меняйте его без необходимости."
+    },
+    {
+      "name": "address",
+      "type": "textarea",
+      "label": "Адрес",
+      "help": "Адрес объекта для внутренних справочников и отображения в карточке объекта."
+    },
+    {
+      "name": "timezone",
+      "type": "select",
+      "label": "Часовой пояс",
+      "defaultValue": "Europe/Moscow",
+      "options": [
+        {
+          "value": "Africa/Abidjan",
+          "label": "Africa/Abidjan"
+        },
+        {
+          "value": "Africa/Accra",
+          "label": "Africa/Accra"
+        },
+        {
+          "value": "Africa/Addis_Ababa",
+          "label": "Africa/Addis_Ababa"
+        },
+        {
+          "value": "Africa/Algiers",
+          "label": "Africa/Algiers"
+        },
+        {
+          "value": "Africa/Asmera",
+          "label": "Africa/Asmera"
+        },
+        {
+          "value": "Africa/Bamako",
+          "label": "Africa/Bamako"
+        },
+        {
+          "value": "Africa/Bangui",
+          "label": "Africa/Bangui"
+        },
+        {
+          "value": "Africa/Banjul",
+          "label": "Africa/Banjul"
+        },
+        {
+          "value": "Africa/Bissau",
+          "label": "Africa/Bissau"
+        },
+        {
+          "value": "Africa/Blantyre",
+          "label": "Africa/Blantyre"
+        },
+        {
+          "value": "Africa/Brazzaville",
+          "label": "Africa/Brazzaville"
+        },
+        {
+          "value": "Africa/Bujumbura",
+          "label": "Africa/Bujumbura"
+        },
+        {
+          "value": "Africa/Cairo",
+          "label": "Africa/Cairo"
+        },
+        {
+          "value": "Africa/Casablanca",
+          "label": "Africa/Casablanca"
+        },
+        {
+          "value": "Africa/Ceuta",
+          "label": "Africa/Ceuta"
+        },
+        {
+          "value": "Africa/Conakry",
+          "label": "Africa/Conakry"
+        },
+        {
+          "value": "Africa/Dakar",
+          "label": "Africa/Dakar"
+        },
+        {
+          "value": "Africa/Dar_es_Salaam",
+          "label": "Africa/Dar_es_Salaam"
+        },
+        {
+          "value": "Africa/Djibouti",
+          "label": "Africa/Djibouti"
+        },
+        {
+          "value": "Africa/Douala",
+          "label": "Africa/Douala"
+        },
+        {
+          "value": "Africa/El_Aaiun",
+          "label": "Africa/El_Aaiun"
+        },
+        {
+          "value": "Africa/Freetown",
+          "label": "Africa/Freetown"
+        },
+        {
+          "value": "Africa/Gaborone",
+          "label": "Africa/Gaborone"
+        },
+        {
+          "value": "Africa/Harare",
+          "label": "Africa/Harare"
+        },
+        {
+          "value": "Africa/Johannesburg",
+          "label": "Africa/Johannesburg"
+        },
+        {
+          "value": "Africa/Juba",
+          "label": "Africa/Juba"
+        },
+        {
+          "value": "Africa/Kampala",
+          "label": "Africa/Kampala"
+        },
+        {
+          "value": "Africa/Khartoum",
+          "label": "Africa/Khartoum"
+        },
+        {
+          "value": "Africa/Kigali",
+          "label": "Africa/Kigali"
+        },
+        {
+          "value": "Africa/Kinshasa",
+          "label": "Africa/Kinshasa"
+        },
+        {
+          "value": "Africa/Lagos",
+          "label": "Africa/Lagos"
+        },
+        {
+          "value": "Africa/Libreville",
+          "label": "Africa/Libreville"
+        },
+        {
+          "value": "Africa/Lome",
+          "label": "Africa/Lome"
+        },
+        {
+          "value": "Africa/Luanda",
+          "label": "Africa/Luanda"
+        },
+        {
+          "value": "Africa/Lubumbashi",
+          "label": "Africa/Lubumbashi"
+        },
+        {
+          "value": "Africa/Lusaka",
+          "label": "Africa/Lusaka"
+        },
+        {
+          "value": "Africa/Malabo",
+          "label": "Africa/Malabo"
+        },
+        {
+          "value": "Africa/Maputo",
+          "label": "Africa/Maputo"
+        },
+        {
+          "value": "Africa/Maseru",
+          "label": "Africa/Maseru"
+        },
+        {
+          "value": "Africa/Mbabane",
+          "label": "Africa/Mbabane"
+        },
+        {
+          "value": "Africa/Mogadishu",
+          "label": "Africa/Mogadishu"
+        },
+        {
+          "value": "Africa/Monrovia",
+          "label": "Africa/Monrovia"
+        },
+        {
+          "value": "Africa/Nairobi",
+          "label": "Africa/Nairobi"
+        },
+        {
+          "value": "Africa/Ndjamena",
+          "label": "Africa/Ndjamena"
+        },
+        {
+          "value": "Africa/Niamey",
+          "label": "Africa/Niamey"
+        },
+        {
+          "value": "Africa/Nouakchott",
+          "label": "Africa/Nouakchott"
+        },
+        {
+          "value": "Africa/Ouagadougou",
+          "label": "Africa/Ouagadougou"
+        },
+        {
+          "value": "Africa/Porto-Novo",
+          "label": "Africa/Porto-Novo"
+        },
+        {
+          "value": "Africa/Sao_Tome",
+          "label": "Africa/Sao_Tome"
+        },
+        {
+          "value": "Africa/Tripoli",
+          "label": "Africa/Tripoli"
+        },
+        {
+          "value": "Africa/Tunis",
+          "label": "Africa/Tunis"
+        },
+        {
+          "value": "Africa/Windhoek",
+          "label": "Africa/Windhoek"
+        },
+        {
+          "value": "America/Adak",
+          "label": "America/Adak"
+        },
+        {
+          "value": "America/Anchorage",
+          "label": "America/Anchorage"
+        },
+        {
+          "value": "America/Anguilla",
+          "label": "America/Anguilla"
+        },
+        {
+          "value": "America/Antigua",
+          "label": "America/Antigua"
+        },
+        {
+          "value": "America/Araguaina",
+          "label": "America/Araguaina"
+        },
+        {
+          "value": "America/Argentina/La_Rioja",
+          "label": "America/Argentina/La_Rioja"
+        },
+        {
+          "value": "America/Argentina/Rio_Gallegos",
+          "label": "America/Argentina/Rio_Gallegos"
+        },
+        {
+          "value": "America/Argentina/Salta",
+          "label": "America/Argentina/Salta"
+        },
+        {
+          "value": "America/Argentina/San_Juan",
+          "label": "America/Argentina/San_Juan"
+        },
+        {
+          "value": "America/Argentina/San_Luis",
+          "label": "America/Argentina/San_Luis"
+        },
+        {
+          "value": "America/Argentina/Tucuman",
+          "label": "America/Argentina/Tucuman"
+        },
+        {
+          "value": "America/Argentina/Ushuaia",
+          "label": "America/Argentina/Ushuaia"
+        },
+        {
+          "value": "America/Aruba",
+          "label": "America/Aruba"
+        },
+        {
+          "value": "America/Asuncion",
+          "label": "America/Asuncion"
+        },
+        {
+          "value": "America/Bahia",
+          "label": "America/Bahia"
+        },
+        {
+          "value": "America/Bahia_Banderas",
+          "label": "America/Bahia_Banderas"
+        },
+        {
+          "value": "America/Barbados",
+          "label": "America/Barbados"
+        },
+        {
+          "value": "America/Belem",
+          "label": "America/Belem"
+        },
+        {
+          "value": "America/Belize",
+          "label": "America/Belize"
+        },
+        {
+          "value": "America/Blanc-Sablon",
+          "label": "America/Blanc-Sablon"
+        },
+        {
+          "value": "America/Boa_Vista",
+          "label": "America/Boa_Vista"
+        },
+        {
+          "value": "America/Bogota",
+          "label": "America/Bogota"
+        },
+        {
+          "value": "America/Boise",
+          "label": "America/Boise"
+        },
+        {
+          "value": "America/Buenos_Aires",
+          "label": "America/Buenos_Aires"
+        },
+        {
+          "value": "America/Cambridge_Bay",
+          "label": "America/Cambridge_Bay"
+        },
+        {
+          "value": "America/Campo_Grande",
+          "label": "America/Campo_Grande"
+        },
+        {
+          "value": "America/Cancun",
+          "label": "America/Cancun"
+        },
+        {
+          "value": "America/Caracas",
+          "label": "America/Caracas"
+        },
+        {
+          "value": "America/Catamarca",
+          "label": "America/Catamarca"
+        },
+        {
+          "value": "America/Cayenne",
+          "label": "America/Cayenne"
+        },
+        {
+          "value": "America/Cayman",
+          "label": "America/Cayman"
+        },
+        {
+          "value": "America/Chicago",
+          "label": "America/Chicago"
+        },
+        {
+          "value": "America/Chihuahua",
+          "label": "America/Chihuahua"
+        },
+        {
+          "value": "America/Ciudad_Juarez",
+          "label": "America/Ciudad_Juarez"
+        },
+        {
+          "value": "America/Coral_Harbour",
+          "label": "America/Coral_Harbour"
+        },
+        {
+          "value": "America/Cordoba",
+          "label": "America/Cordoba"
+        },
+        {
+          "value": "America/Costa_Rica",
+          "label": "America/Costa_Rica"
+        },
+        {
+          "value": "America/Coyhaique",
+          "label": "America/Coyhaique"
+        },
+        {
+          "value": "America/Creston",
+          "label": "America/Creston"
+        },
+        {
+          "value": "America/Cuiaba",
+          "label": "America/Cuiaba"
+        },
+        {
+          "value": "America/Curacao",
+          "label": "America/Curacao"
+        },
+        {
+          "value": "America/Danmarkshavn",
+          "label": "America/Danmarkshavn"
+        },
+        {
+          "value": "America/Dawson",
+          "label": "America/Dawson"
+        },
+        {
+          "value": "America/Dawson_Creek",
+          "label": "America/Dawson_Creek"
+        },
+        {
+          "value": "America/Denver",
+          "label": "America/Denver"
+        },
+        {
+          "value": "America/Detroit",
+          "label": "America/Detroit"
+        },
+        {
+          "value": "America/Dominica",
+          "label": "America/Dominica"
+        },
+        {
+          "value": "America/Edmonton",
+          "label": "America/Edmonton"
+        },
+        {
+          "value": "America/Eirunepe",
+          "label": "America/Eirunepe"
+        },
+        {
+          "value": "America/El_Salvador",
+          "label": "America/El_Salvador"
+        },
+        {
+          "value": "America/Fort_Nelson",
+          "label": "America/Fort_Nelson"
+        },
+        {
+          "value": "America/Fortaleza",
+          "label": "America/Fortaleza"
+        },
+        {
+          "value": "America/Glace_Bay",
+          "label": "America/Glace_Bay"
+        },
+        {
+          "value": "America/Godthab",
+          "label": "America/Godthab"
+        },
+        {
+          "value": "America/Goose_Bay",
+          "label": "America/Goose_Bay"
+        },
+        {
+          "value": "America/Grand_Turk",
+          "label": "America/Grand_Turk"
+        },
+        {
+          "value": "America/Grenada",
+          "label": "America/Grenada"
+        },
+        {
+          "value": "America/Guadeloupe",
+          "label": "America/Guadeloupe"
+        },
+        {
+          "value": "America/Guatemala",
+          "label": "America/Guatemala"
+        },
+        {
+          "value": "America/Guayaquil",
+          "label": "America/Guayaquil"
+        },
+        {
+          "value": "America/Guyana",
+          "label": "America/Guyana"
+        },
+        {
+          "value": "America/Halifax",
+          "label": "America/Halifax"
+        },
+        {
+          "value": "America/Havana",
+          "label": "America/Havana"
+        },
+        {
+          "value": "America/Hermosillo",
+          "label": "America/Hermosillo"
+        },
+        {
+          "value": "America/Indiana/Knox",
+          "label": "America/Indiana/Knox"
+        },
+        {
+          "value": "America/Indiana/Marengo",
+          "label": "America/Indiana/Marengo"
+        },
+        {
+          "value": "America/Indiana/Petersburg",
+          "label": "America/Indiana/Petersburg"
+        },
+        {
+          "value": "America/Indiana/Tell_City",
+          "label": "America/Indiana/Tell_City"
+        },
+        {
+          "value": "America/Indiana/Vevay",
+          "label": "America/Indiana/Vevay"
+        },
+        {
+          "value": "America/Indiana/Vincennes",
+          "label": "America/Indiana/Vincennes"
+        },
+        {
+          "value": "America/Indiana/Winamac",
+          "label": "America/Indiana/Winamac"
+        },
+        {
+          "value": "America/Indianapolis",
+          "label": "America/Indianapolis"
+        },
+        {
+          "value": "America/Inuvik",
+          "label": "America/Inuvik"
+        },
+        {
+          "value": "America/Iqaluit",
+          "label": "America/Iqaluit"
+        },
+        {
+          "value": "America/Jamaica",
+          "label": "America/Jamaica"
+        },
+        {
+          "value": "America/Jujuy",
+          "label": "America/Jujuy"
+        },
+        {
+          "value": "America/Juneau",
+          "label": "America/Juneau"
+        },
+        {
+          "value": "America/Kentucky/Monticello",
+          "label": "America/Kentucky/Monticello"
+        },
+        {
+          "value": "America/Kralendijk",
+          "label": "America/Kralendijk"
+        },
+        {
+          "value": "America/La_Paz",
+          "label": "America/La_Paz"
+        },
+        {
+          "value": "America/Lima",
+          "label": "America/Lima"
+        },
+        {
+          "value": "America/Los_Angeles",
+          "label": "America/Los_Angeles"
+        },
+        {
+          "value": "America/Louisville",
+          "label": "America/Louisville"
+        },
+        {
+          "value": "America/Lower_Princes",
+          "label": "America/Lower_Princes"
+        },
+        {
+          "value": "America/Maceio",
+          "label": "America/Maceio"
+        },
+        {
+          "value": "America/Managua",
+          "label": "America/Managua"
+        },
+        {
+          "value": "America/Manaus",
+          "label": "America/Manaus"
+        },
+        {
+          "value": "America/Marigot",
+          "label": "America/Marigot"
+        },
+        {
+          "value": "America/Martinique",
+          "label": "America/Martinique"
+        },
+        {
+          "value": "America/Matamoros",
+          "label": "America/Matamoros"
+        },
+        {
+          "value": "America/Mazatlan",
+          "label": "America/Mazatlan"
+        },
+        {
+          "value": "America/Mendoza",
+          "label": "America/Mendoza"
+        },
+        {
+          "value": "America/Menominee",
+          "label": "America/Menominee"
+        },
+        {
+          "value": "America/Merida",
+          "label": "America/Merida"
+        },
+        {
+          "value": "America/Metlakatla",
+          "label": "America/Metlakatla"
+        },
+        {
+          "value": "America/Mexico_City",
+          "label": "America/Mexico_City"
+        },
+        {
+          "value": "America/Miquelon",
+          "label": "America/Miquelon"
+        },
+        {
+          "value": "America/Moncton",
+          "label": "America/Moncton"
+        },
+        {
+          "value": "America/Monterrey",
+          "label": "America/Monterrey"
+        },
+        {
+          "value": "America/Montevideo",
+          "label": "America/Montevideo"
+        },
+        {
+          "value": "America/Montserrat",
+          "label": "America/Montserrat"
+        },
+        {
+          "value": "America/Nassau",
+          "label": "America/Nassau"
+        },
+        {
+          "value": "America/New_York",
+          "label": "America/New_York"
+        },
+        {
+          "value": "America/Nome",
+          "label": "America/Nome"
+        },
+        {
+          "value": "America/Noronha",
+          "label": "America/Noronha"
+        },
+        {
+          "value": "America/North_Dakota/Beulah",
+          "label": "America/North_Dakota/Beulah"
+        },
+        {
+          "value": "America/North_Dakota/Center",
+          "label": "America/North_Dakota/Center"
+        },
+        {
+          "value": "America/North_Dakota/New_Salem",
+          "label": "America/North_Dakota/New_Salem"
+        },
+        {
+          "value": "America/Ojinaga",
+          "label": "America/Ojinaga"
+        },
+        {
+          "value": "America/Panama",
+          "label": "America/Panama"
+        },
+        {
+          "value": "America/Paramaribo",
+          "label": "America/Paramaribo"
+        },
+        {
+          "value": "America/Phoenix",
+          "label": "America/Phoenix"
+        },
+        {
+          "value": "America/Port-au-Prince",
+          "label": "America/Port-au-Prince"
+        },
+        {
+          "value": "America/Port_of_Spain",
+          "label": "America/Port_of_Spain"
+        },
+        {
+          "value": "America/Porto_Velho",
+          "label": "America/Porto_Velho"
+        },
+        {
+          "value": "America/Puerto_Rico",
+          "label": "America/Puerto_Rico"
+        },
+        {
+          "value": "America/Punta_Arenas",
+          "label": "America/Punta_Arenas"
+        },
+        {
+          "value": "America/Rankin_Inlet",
+          "label": "America/Rankin_Inlet"
+        },
+        {
+          "value": "America/Recife",
+          "label": "America/Recife"
+        },
+        {
+          "value": "America/Regina",
+          "label": "America/Regina"
+        },
+        {
+          "value": "America/Resolute",
+          "label": "America/Resolute"
+        },
+        {
+          "value": "America/Rio_Branco",
+          "label": "America/Rio_Branco"
+        },
+        {
+          "value": "America/Santarem",
+          "label": "America/Santarem"
+        },
+        {
+          "value": "America/Santiago",
+          "label": "America/Santiago"
+        },
+        {
+          "value": "America/Santo_Domingo",
+          "label": "America/Santo_Domingo"
+        },
+        {
+          "value": "America/Sao_Paulo",
+          "label": "America/Sao_Paulo"
+        },
+        {
+          "value": "America/Scoresbysund",
+          "label": "America/Scoresbysund"
+        },
+        {
+          "value": "America/Sitka",
+          "label": "America/Sitka"
+        },
+        {
+          "value": "America/St_Barthelemy",
+          "label": "America/St_Barthelemy"
+        },
+        {
+          "value": "America/St_Johns",
+          "label": "America/St_Johns"
+        },
+        {
+          "value": "America/St_Kitts",
+          "label": "America/St_Kitts"
+        },
+        {
+          "value": "America/St_Lucia",
+          "label": "America/St_Lucia"
+        },
+        {
+          "value": "America/St_Thomas",
+          "label": "America/St_Thomas"
+        },
+        {
+          "value": "America/St_Vincent",
+          "label": "America/St_Vincent"
+        },
+        {
+          "value": "America/Swift_Current",
+          "label": "America/Swift_Current"
+        },
+        {
+          "value": "America/Tegucigalpa",
+          "label": "America/Tegucigalpa"
+        },
+        {
+          "value": "America/Thule",
+          "label": "America/Thule"
+        },
+        {
+          "value": "America/Tijuana",
+          "label": "America/Tijuana"
+        },
+        {
+          "value": "America/Toronto",
+          "label": "America/Toronto"
+        },
+        {
+          "value": "America/Tortola",
+          "label": "America/Tortola"
+        },
+        {
+          "value": "America/Vancouver",
+          "label": "America/Vancouver"
+        },
+        {
+          "value": "America/Whitehorse",
+          "label": "America/Whitehorse"
+        },
+        {
+          "value": "America/Winnipeg",
+          "label": "America/Winnipeg"
+        },
+        {
+          "value": "America/Yakutat",
+          "label": "America/Yakutat"
+        },
+        {
+          "value": "Antarctica/Casey",
+          "label": "Antarctica/Casey"
+        },
+        {
+          "value": "Antarctica/Davis",
+          "label": "Antarctica/Davis"
+        },
+        {
+          "value": "Antarctica/DumontDUrville",
+          "label": "Antarctica/DumontDUrville"
+        },
+        {
+          "value": "Antarctica/Macquarie",
+          "label": "Antarctica/Macquarie"
+        },
+        {
+          "value": "Antarctica/Mawson",
+          "label": "Antarctica/Mawson"
+        },
+        {
+          "value": "Antarctica/McMurdo",
+          "label": "Antarctica/McMurdo"
+        },
+        {
+          "value": "Antarctica/Palmer",
+          "label": "Antarctica/Palmer"
+        },
+        {
+          "value": "Antarctica/Rothera",
+          "label": "Antarctica/Rothera"
+        },
+        {
+          "value": "Antarctica/Syowa",
+          "label": "Antarctica/Syowa"
+        },
+        {
+          "value": "Antarctica/Troll",
+          "label": "Antarctica/Troll"
+        },
+        {
+          "value": "Antarctica/Vostok",
+          "label": "Antarctica/Vostok"
+        },
+        {
+          "value": "Arctic/Longyearbyen",
+          "label": "Arctic/Longyearbyen"
+        },
+        {
+          "value": "Asia/Aden",
+          "label": "Asia/Aden"
+        },
+        {
+          "value": "Asia/Almaty",
+          "label": "Asia/Almaty"
+        },
+        {
+          "value": "Asia/Amman",
+          "label": "Asia/Amman"
+        },
+        {
+          "value": "Asia/Anadyr",
+          "label": "Asia/Anadyr"
+        },
+        {
+          "value": "Asia/Aqtau",
+          "label": "Asia/Aqtau"
+        },
+        {
+          "value": "Asia/Aqtobe",
+          "label": "Asia/Aqtobe"
+        },
+        {
+          "value": "Asia/Ashgabat",
+          "label": "Asia/Ashgabat"
+        },
+        {
+          "value": "Asia/Atyrau",
+          "label": "Asia/Atyrau"
+        },
+        {
+          "value": "Asia/Baghdad",
+          "label": "Asia/Baghdad"
+        },
+        {
+          "value": "Asia/Bahrain",
+          "label": "Asia/Bahrain"
+        },
+        {
+          "value": "Asia/Baku",
+          "label": "Asia/Baku"
+        },
+        {
+          "value": "Asia/Bangkok",
+          "label": "Asia/Bangkok"
+        },
+        {
+          "value": "Asia/Barnaul",
+          "label": "Asia/Barnaul"
+        },
+        {
+          "value": "Asia/Beirut",
+          "label": "Asia/Beirut"
+        },
+        {
+          "value": "Asia/Bishkek",
+          "label": "Asia/Bishkek"
+        },
+        {
+          "value": "Asia/Brunei",
+          "label": "Asia/Brunei"
+        },
+        {
+          "value": "Asia/Calcutta",
+          "label": "Asia/Calcutta"
+        },
+        {
+          "value": "Asia/Chita",
+          "label": "Asia/Chita"
+        },
+        {
+          "value": "Asia/Colombo",
+          "label": "Asia/Colombo"
+        },
+        {
+          "value": "Asia/Damascus",
+          "label": "Asia/Damascus"
+        },
+        {
+          "value": "Asia/Dhaka",
+          "label": "Asia/Dhaka"
+        },
+        {
+          "value": "Asia/Dili",
+          "label": "Asia/Dili"
+        },
+        {
+          "value": "Asia/Dubai",
+          "label": "Asia/Dubai"
+        },
+        {
+          "value": "Asia/Dushanbe",
+          "label": "Asia/Dushanbe"
+        },
+        {
+          "value": "Asia/Famagusta",
+          "label": "Asia/Famagusta"
+        },
+        {
+          "value": "Asia/Gaza",
+          "label": "Asia/Gaza"
+        },
+        {
+          "value": "Asia/Hebron",
+          "label": "Asia/Hebron"
+        },
+        {
+          "value": "Asia/Hong_Kong",
+          "label": "Asia/Hong_Kong"
+        },
+        {
+          "value": "Asia/Hovd",
+          "label": "Asia/Hovd"
+        },
+        {
+          "value": "Asia/Irkutsk",
+          "label": "Asia/Irkutsk"
+        },
+        {
+          "value": "Asia/Jakarta",
+          "label": "Asia/Jakarta"
+        },
+        {
+          "value": "Asia/Jayapura",
+          "label": "Asia/Jayapura"
+        },
+        {
+          "value": "Asia/Jerusalem",
+          "label": "Asia/Jerusalem"
+        },
+        {
+          "value": "Asia/Kabul",
+          "label": "Asia/Kabul"
+        },
+        {
+          "value": "Asia/Kamchatka",
+          "label": "Asia/Kamchatka"
+        },
+        {
+          "value": "Asia/Karachi",
+          "label": "Asia/Karachi"
+        },
+        {
+          "value": "Asia/Katmandu",
+          "label": "Asia/Katmandu"
+        },
+        {
+          "value": "Asia/Khandyga",
+          "label": "Asia/Khandyga"
+        },
+        {
+          "value": "Asia/Krasnoyarsk",
+          "label": "Asia/Krasnoyarsk"
+        },
+        {
+          "value": "Asia/Kuala_Lumpur",
+          "label": "Asia/Kuala_Lumpur"
+        },
+        {
+          "value": "Asia/Kuching",
+          "label": "Asia/Kuching"
+        },
+        {
+          "value": "Asia/Kuwait",
+          "label": "Asia/Kuwait"
+        },
+        {
+          "value": "Asia/Macau",
+          "label": "Asia/Macau"
+        },
+        {
+          "value": "Asia/Magadan",
+          "label": "Asia/Magadan"
+        },
+        {
+          "value": "Asia/Makassar",
+          "label": "Asia/Makassar"
+        },
+        {
+          "value": "Asia/Manila",
+          "label": "Asia/Manila"
+        },
+        {
+          "value": "Asia/Muscat",
+          "label": "Asia/Muscat"
+        },
+        {
+          "value": "Asia/Nicosia",
+          "label": "Asia/Nicosia"
+        },
+        {
+          "value": "Asia/Novokuznetsk",
+          "label": "Asia/Novokuznetsk"
+        },
+        {
+          "value": "Asia/Novosibirsk",
+          "label": "Asia/Novosibirsk"
+        },
+        {
+          "value": "Asia/Omsk",
+          "label": "Asia/Omsk"
+        },
+        {
+          "value": "Asia/Oral",
+          "label": "Asia/Oral"
+        },
+        {
+          "value": "Asia/Phnom_Penh",
+          "label": "Asia/Phnom_Penh"
+        },
+        {
+          "value": "Asia/Pontianak",
+          "label": "Asia/Pontianak"
+        },
+        {
+          "value": "Asia/Pyongyang",
+          "label": "Asia/Pyongyang"
+        },
+        {
+          "value": "Asia/Qatar",
+          "label": "Asia/Qatar"
+        },
+        {
+          "value": "Asia/Qostanay",
+          "label": "Asia/Qostanay"
+        },
+        {
+          "value": "Asia/Qyzylorda",
+          "label": "Asia/Qyzylorda"
+        },
+        {
+          "value": "Asia/Rangoon",
+          "label": "Asia/Rangoon"
+        },
+        {
+          "value": "Asia/Riyadh",
+          "label": "Asia/Riyadh"
+        },
+        {
+          "value": "Asia/Saigon",
+          "label": "Asia/Saigon"
+        },
+        {
+          "value": "Asia/Sakhalin",
+          "label": "Asia/Sakhalin"
+        },
+        {
+          "value": "Asia/Samarkand",
+          "label": "Asia/Samarkand"
+        },
+        {
+          "value": "Asia/Seoul",
+          "label": "Asia/Seoul"
+        },
+        {
+          "value": "Asia/Shanghai",
+          "label": "Asia/Shanghai"
+        },
+        {
+          "value": "Asia/Singapore",
+          "label": "Asia/Singapore"
+        },
+        {
+          "value": "Asia/Srednekolymsk",
+          "label": "Asia/Srednekolymsk"
+        },
+        {
+          "value": "Asia/Taipei",
+          "label": "Asia/Taipei"
+        },
+        {
+          "value": "Asia/Tashkent",
+          "label": "Asia/Tashkent"
+        },
+        {
+          "value": "Asia/Tbilisi",
+          "label": "Asia/Tbilisi"
+        },
+        {
+          "value": "Asia/Tehran",
+          "label": "Asia/Tehran"
+        },
+        {
+          "value": "Asia/Thimphu",
+          "label": "Asia/Thimphu"
+        },
+        {
+          "value": "Asia/Tokyo",
+          "label": "Asia/Tokyo"
+        },
+        {
+          "value": "Asia/Tomsk",
+          "label": "Asia/Tomsk"
+        },
+        {
+          "value": "Asia/Ulaanbaatar",
+          "label": "Asia/Ulaanbaatar"
+        },
+        {
+          "value": "Asia/Urumqi",
+          "label": "Asia/Urumqi"
+        },
+        {
+          "value": "Asia/Ust-Nera",
+          "label": "Asia/Ust-Nera"
+        },
+        {
+          "value": "Asia/Vientiane",
+          "label": "Asia/Vientiane"
+        },
+        {
+          "value": "Asia/Vladivostok",
+          "label": "Asia/Vladivostok"
+        },
+        {
+          "value": "Asia/Yakutsk",
+          "label": "Asia/Yakutsk"
+        },
+        {
+          "value": "Asia/Yekaterinburg",
+          "label": "Asia/Yekaterinburg"
+        },
+        {
+          "value": "Asia/Yerevan",
+          "label": "Asia/Yerevan"
+        },
+        {
+          "value": "Atlantic/Azores",
+          "label": "Atlantic/Azores"
+        },
+        {
+          "value": "Atlantic/Bermuda",
+          "label": "Atlantic/Bermuda"
+        },
+        {
+          "value": "Atlantic/Canary",
+          "label": "Atlantic/Canary"
+        },
+        {
+          "value": "Atlantic/Cape_Verde",
+          "label": "Atlantic/Cape_Verde"
+        },
+        {
+          "value": "Atlantic/Faeroe",
+          "label": "Atlantic/Faeroe"
+        },
+        {
+          "value": "Atlantic/Madeira",
+          "label": "Atlantic/Madeira"
+        },
+        {
+          "value": "Atlantic/Reykjavik",
+          "label": "Atlantic/Reykjavik"
+        },
+        {
+          "value": "Atlantic/South_Georgia",
+          "label": "Atlantic/South_Georgia"
+        },
+        {
+          "value": "Atlantic/St_Helena",
+          "label": "Atlantic/St_Helena"
+        },
+        {
+          "value": "Atlantic/Stanley",
+          "label": "Atlantic/Stanley"
+        },
+        {
+          "value": "Australia/Adelaide",
+          "label": "Australia/Adelaide"
+        },
+        {
+          "value": "Australia/Brisbane",
+          "label": "Australia/Brisbane"
+        },
+        {
+          "value": "Australia/Broken_Hill",
+          "label": "Australia/Broken_Hill"
+        },
+        {
+          "value": "Australia/Darwin",
+          "label": "Australia/Darwin"
+        },
+        {
+          "value": "Australia/Eucla",
+          "label": "Australia/Eucla"
+        },
+        {
+          "value": "Australia/Hobart",
+          "label": "Australia/Hobart"
+        },
+        {
+          "value": "Australia/Lindeman",
+          "label": "Australia/Lindeman"
+        },
+        {
+          "value": "Australia/Lord_Howe",
+          "label": "Australia/Lord_Howe"
+        },
+        {
+          "value": "Australia/Melbourne",
+          "label": "Australia/Melbourne"
+        },
+        {
+          "value": "Australia/Perth",
+          "label": "Australia/Perth"
+        },
+        {
+          "value": "Australia/Sydney",
+          "label": "Australia/Sydney"
+        },
+        {
+          "value": "Europe/Amsterdam",
+          "label": "Europe/Amsterdam"
+        },
+        {
+          "value": "Europe/Andorra",
+          "label": "Europe/Andorra"
+        },
+        {
+          "value": "Europe/Astrakhan",
+          "label": "Europe/Astrakhan"
+        },
+        {
+          "value": "Europe/Athens",
+          "label": "Europe/Athens"
+        },
+        {
+          "value": "Europe/Belgrade",
+          "label": "Europe/Belgrade"
+        },
+        {
+          "value": "Europe/Berlin",
+          "label": "Europe/Berlin"
+        },
+        {
+          "value": "Europe/Bratislava",
+          "label": "Europe/Bratislava"
+        },
+        {
+          "value": "Europe/Brussels",
+          "label": "Europe/Brussels"
+        },
+        {
+          "value": "Europe/Bucharest",
+          "label": "Europe/Bucharest"
+        },
+        {
+          "value": "Europe/Budapest",
+          "label": "Europe/Budapest"
+        },
+        {
+          "value": "Europe/Busingen",
+          "label": "Europe/Busingen"
+        },
+        {
+          "value": "Europe/Chisinau",
+          "label": "Europe/Chisinau"
+        },
+        {
+          "value": "Europe/Copenhagen",
+          "label": "Europe/Copenhagen"
+        },
+        {
+          "value": "Europe/Dublin",
+          "label": "Europe/Dublin"
+        },
+        {
+          "value": "Europe/Gibraltar",
+          "label": "Europe/Gibraltar"
+        },
+        {
+          "value": "Europe/Guernsey",
+          "label": "Europe/Guernsey"
+        },
+        {
+          "value": "Europe/Helsinki",
+          "label": "Europe/Helsinki"
+        },
+        {
+          "value": "Europe/Isle_of_Man",
+          "label": "Europe/Isle_of_Man"
+        },
+        {
+          "value": "Europe/Istanbul",
+          "label": "Europe/Istanbul"
+        },
+        {
+          "value": "Europe/Jersey",
+          "label": "Europe/Jersey"
+        },
+        {
+          "value": "Europe/Kaliningrad",
+          "label": "Europe/Kaliningrad"
+        },
+        {
+          "value": "Europe/Kiev",
+          "label": "Europe/Kiev"
+        },
+        {
+          "value": "Europe/Kirov",
+          "label": "Europe/Kirov"
+        },
+        {
+          "value": "Europe/Lisbon",
+          "label": "Europe/Lisbon"
+        },
+        {
+          "value": "Europe/Ljubljana",
+          "label": "Europe/Ljubljana"
+        },
+        {
+          "value": "Europe/London",
+          "label": "Europe/London"
+        },
+        {
+          "value": "Europe/Luxembourg",
+          "label": "Europe/Luxembourg"
+        },
+        {
+          "value": "Europe/Madrid",
+          "label": "Europe/Madrid"
+        },
+        {
+          "value": "Europe/Malta",
+          "label": "Europe/Malta"
+        },
+        {
+          "value": "Europe/Mariehamn",
+          "label": "Europe/Mariehamn"
+        },
+        {
+          "value": "Europe/Minsk",
+          "label": "Europe/Minsk"
+        },
+        {
+          "value": "Europe/Monaco",
+          "label": "Europe/Monaco"
+        },
+        {
+          "value": "Europe/Moscow",
+          "label": "Europe/Moscow"
+        },
+        {
+          "value": "Europe/Oslo",
+          "label": "Europe/Oslo"
+        },
+        {
+          "value": "Europe/Paris",
+          "label": "Europe/Paris"
+        },
+        {
+          "value": "Europe/Podgorica",
+          "label": "Europe/Podgorica"
+        },
+        {
+          "value": "Europe/Prague",
+          "label": "Europe/Prague"
+        },
+        {
+          "value": "Europe/Riga",
+          "label": "Europe/Riga"
+        },
+        {
+          "value": "Europe/Rome",
+          "label": "Europe/Rome"
+        },
+        {
+          "value": "Europe/Samara",
+          "label": "Europe/Samara"
+        },
+        {
+          "value": "Europe/San_Marino",
+          "label": "Europe/San_Marino"
+        },
+        {
+          "value": "Europe/Sarajevo",
+          "label": "Europe/Sarajevo"
+        },
+        {
+          "value": "Europe/Saratov",
+          "label": "Europe/Saratov"
+        },
+        {
+          "value": "Europe/Simferopol",
+          "label": "Europe/Simferopol"
+        },
+        {
+          "value": "Europe/Skopje",
+          "label": "Europe/Skopje"
+        },
+        {
+          "value": "Europe/Sofia",
+          "label": "Europe/Sofia"
+        },
+        {
+          "value": "Europe/Stockholm",
+          "label": "Europe/Stockholm"
+        },
+        {
+          "value": "Europe/Tallinn",
+          "label": "Europe/Tallinn"
+        },
+        {
+          "value": "Europe/Tirane",
+          "label": "Europe/Tirane"
+        },
+        {
+          "value": "Europe/Ulyanovsk",
+          "label": "Europe/Ulyanovsk"
+        },
+        {
+          "value": "Europe/Vaduz",
+          "label": "Europe/Vaduz"
+        },
+        {
+          "value": "Europe/Vatican",
+          "label": "Europe/Vatican"
+        },
+        {
+          "value": "Europe/Vienna",
+          "label": "Europe/Vienna"
+        },
+        {
+          "value": "Europe/Vilnius",
+          "label": "Europe/Vilnius"
+        },
+        {
+          "value": "Europe/Volgograd",
+          "label": "Europe/Volgograd"
+        },
+        {
+          "value": "Europe/Warsaw",
+          "label": "Europe/Warsaw"
+        },
+        {
+          "value": "Europe/Zagreb",
+          "label": "Europe/Zagreb"
+        },
+        {
+          "value": "Europe/Zurich",
+          "label": "Europe/Zurich"
+        },
+        {
+          "value": "Indian/Antananarivo",
+          "label": "Indian/Antananarivo"
+        },
+        {
+          "value": "Indian/Chagos",
+          "label": "Indian/Chagos"
+        },
+        {
+          "value": "Indian/Christmas",
+          "label": "Indian/Christmas"
+        },
+        {
+          "value": "Indian/Cocos",
+          "label": "Indian/Cocos"
+        },
+        {
+          "value": "Indian/Comoro",
+          "label": "Indian/Comoro"
+        },
+        {
+          "value": "Indian/Kerguelen",
+          "label": "Indian/Kerguelen"
+        },
+        {
+          "value": "Indian/Mahe",
+          "label": "Indian/Mahe"
+        },
+        {
+          "value": "Indian/Maldives",
+          "label": "Indian/Maldives"
+        },
+        {
+          "value": "Indian/Mauritius",
+          "label": "Indian/Mauritius"
+        },
+        {
+          "value": "Indian/Mayotte",
+          "label": "Indian/Mayotte"
+        },
+        {
+          "value": "Indian/Reunion",
+          "label": "Indian/Reunion"
+        },
+        {
+          "value": "Pacific/Apia",
+          "label": "Pacific/Apia"
+        },
+        {
+          "value": "Pacific/Auckland",
+          "label": "Pacific/Auckland"
+        },
+        {
+          "value": "Pacific/Bougainville",
+          "label": "Pacific/Bougainville"
+        },
+        {
+          "value": "Pacific/Chatham",
+          "label": "Pacific/Chatham"
+        },
+        {
+          "value": "Pacific/Easter",
+          "label": "Pacific/Easter"
+        },
+        {
+          "value": "Pacific/Efate",
+          "label": "Pacific/Efate"
+        },
+        {
+          "value": "Pacific/Enderbury",
+          "label": "Pacific/Enderbury"
+        },
+        {
+          "value": "Pacific/Fakaofo",
+          "label": "Pacific/Fakaofo"
+        },
+        {
+          "value": "Pacific/Fiji",
+          "label": "Pacific/Fiji"
+        },
+        {
+          "value": "Pacific/Funafuti",
+          "label": "Pacific/Funafuti"
+        },
+        {
+          "value": "Pacific/Galapagos",
+          "label": "Pacific/Galapagos"
+        },
+        {
+          "value": "Pacific/Gambier",
+          "label": "Pacific/Gambier"
+        },
+        {
+          "value": "Pacific/Guadalcanal",
+          "label": "Pacific/Guadalcanal"
+        },
+        {
+          "value": "Pacific/Guam",
+          "label": "Pacific/Guam"
+        },
+        {
+          "value": "Pacific/Honolulu",
+          "label": "Pacific/Honolulu"
+        },
+        {
+          "value": "Pacific/Kiritimati",
+          "label": "Pacific/Kiritimati"
+        },
+        {
+          "value": "Pacific/Kosrae",
+          "label": "Pacific/Kosrae"
+        },
+        {
+          "value": "Pacific/Kwajalein",
+          "label": "Pacific/Kwajalein"
+        },
+        {
+          "value": "Pacific/Majuro",
+          "label": "Pacific/Majuro"
+        },
+        {
+          "value": "Pacific/Marquesas",
+          "label": "Pacific/Marquesas"
+        },
+        {
+          "value": "Pacific/Midway",
+          "label": "Pacific/Midway"
+        },
+        {
+          "value": "Pacific/Nauru",
+          "label": "Pacific/Nauru"
+        },
+        {
+          "value": "Pacific/Niue",
+          "label": "Pacific/Niue"
+        },
+        {
+          "value": "Pacific/Norfolk",
+          "label": "Pacific/Norfolk"
+        },
+        {
+          "value": "Pacific/Noumea",
+          "label": "Pacific/Noumea"
+        },
+        {
+          "value": "Pacific/Pago_Pago",
+          "label": "Pacific/Pago_Pago"
+        },
+        {
+          "value": "Pacific/Palau",
+          "label": "Pacific/Palau"
+        },
+        {
+          "value": "Pacific/Pitcairn",
+          "label": "Pacific/Pitcairn"
+        },
+        {
+          "value": "Pacific/Ponape",
+          "label": "Pacific/Ponape"
+        },
+        {
+          "value": "Pacific/Port_Moresby",
+          "label": "Pacific/Port_Moresby"
+        },
+        {
+          "value": "Pacific/Rarotonga",
+          "label": "Pacific/Rarotonga"
+        },
+        {
+          "value": "Pacific/Saipan",
+          "label": "Pacific/Saipan"
+        },
+        {
+          "value": "Pacific/Tahiti",
+          "label": "Pacific/Tahiti"
+        },
+        {
+          "value": "Pacific/Tarawa",
+          "label": "Pacific/Tarawa"
+        },
+        {
+          "value": "Pacific/Tongatapu",
+          "label": "Pacific/Tongatapu"
+        },
+        {
+          "value": "Pacific/Truk",
+          "label": "Pacific/Truk"
+        },
+        {
+          "value": "Pacific/Wake",
+          "label": "Pacific/Wake"
+        },
+        {
+          "value": "Pacific/Wallis",
+          "label": "Pacific/Wallis"
+        }
+      ],
+      "help": "Часовой пояс объекта. Используется для расписания и автоматических действий."
+    },
+    {
+      "name": "closedSchedule",
+      "type": "group",
+      "label": "Часы работы",
+      "fields": [
+        {
+          "name": "open",
+          "type": "text",
+          "label": "Открытие по умолчанию (HH:MM)",
+          "defaultValue": "09:00",
+          "help": "Время открытия объекта по умолчанию в формате ЧЧ:ММ."
+        },
+        {
+          "name": "close",
+          "type": "text",
+          "label": "Закрытие по умолчанию (HH:MM)",
+          "defaultValue": "21:00",
+          "help": "Время закрытия объекта по умолчанию в формате ЧЧ:ММ."
+        },
+        {
+          "name": "days",
+          "type": "array",
+          "label": "График работы",
+          "fields": [
+            {
+              "name": "day",
+              "type": "select",
+              "required": true,
+              "label": "День недели",
+              "options": [
+                {
+                  "label": "Понедельник",
+                  "value": "mon"
+                },
+                {
+                  "label": "Вторник",
+                  "value": "tue"
+                },
+                {
+                  "label": "Среда",
+                  "value": "wed"
+                },
+                {
+                  "label": "Четверг",
+                  "value": "thu"
+                },
+                {
+                  "label": "Пятница",
+                  "value": "fri"
+                },
+                {
+                  "label": "Суббота",
+                  "value": "sat"
+                },
+                {
+                  "label": "Воскресенье",
+                  "value": "sun"
+                }
+              ],
+              "help": "День недели, для которого задаются особые часы работы."
+            },
+            {
+              "name": "open",
+              "type": "text",
+              "required": true,
+              "label": "Открытие (HH:MM)",
+              "help": "Индивидуальное время открытия для выбранного дня в формате ЧЧ:ММ."
+            },
+            {
+              "name": "close",
+              "type": "text",
+              "required": true,
+              "label": "Закрытие (HH:MM)",
+              "help": "Индивидуальное время закрытия для выбранного дня в формате ЧЧ:ММ."
+            }
+          ],
+          "help": "Если для дня указаны свои часы, они заменяют базовые часы объекта."
+        }
+      ],
+      "help": "Базовый график работы объекта. Используется, если для конкретного дня не задано исключение."
+    },
+    {
+      "name": "settings",
+      "type": "group",
+      "label": "Настройки",
+      "fields": [
+        {
+          "name": "defaultIdleTimeout",
+          "type": "number",
+          "label": "Таймаут бездействия по умолчанию (сек)",
+          "defaultValue": 120,
+          "min": 30,
+          "max": 600,
+          "help": "Через сколько секунд без действий Экспонат возвращается в режим ожидания. Поле применяется ко всем Экспонатам объекта, если у них не задано свое значение."
+        },
+        {
+          "name": "defaultVolume",
+          "type": "number",
+          "label": "Громкость по умолчанию (%)",
+          "defaultValue": 80,
+          "min": 0,
+          "max": 100,
+          "help": "Громкость Экспоната при запуске, если для него не задано собственное значение."
+        }
+      ]
+    }
+  ],
+  "halls": [
+    {
+      "name": "monitoring",
+      "type": "group",
+      "label": "Мониторинг",
+      "fields": [
+        {
+          "name": "maintenanceUntil",
+          "type": "date",
+          "label": "Обслуживание до",
+          "help": "Наследуется объектами внутри этой области"
+        }
+      ],
+      "help": "Окно обслуживания скрывает уведомления, но сохраняет инциденты в журнале"
+    },
+    {
+      "name": "name",
+      "type": "text",
+      "required": true,
+      "label": "Название",
+      "help": "Название локации, которое отображается в структуре объекта и связанных списках."
+    },
+    {
+      "name": "museum",
+      "type": "relationship",
+      "relationTo": "museums",
+      "required": true,
+      "label": "Объект",
+      "help": "Объект, внутри которого находится локация."
+    },
+    {
+      "name": "level",
+      "type": "select",
+      "required": true,
+      "label": "Уровень",
+      "options": [
+        {
+          "label": "1",
+          "value": "1"
+        },
+        {
+          "label": "2",
+          "value": "2"
+        },
+        {
+          "label": "3",
+          "value": "3"
+        }
+      ],
+      "help": "Уровень в дереве локаций. Пример: 1 — здание, 2 — этаж, 3 — зал."
+    },
+    {
+      "name": "description",
+      "type": "textarea",
+      "label": "Описание",
+      "help": "Короткое описание локации для сотрудников CMS."
+    },
+    {
+      "name": "sortOrder",
+      "type": "number",
+      "label": "Порядок сортировки",
+      "defaultValue": 0,
+      "help": "Порядок показа локации среди соседних локаций. Чем меньше число, тем выше локация в списке. При создании назначается следующий свободный номер. После сохранения номер можно изменить; он должен быть уникальным для всех локаций."
+    },
+    {
+      "name": "parentHall",
+      "type": "relationship",
+      "relationTo": "halls",
+      "label": "Локация уровнем выше",
+      "help": "Для уровня 2 выберите здание, для уровня 3 — этаж того же объекта. Сначала укажите объект и уровень."
+    }
+  ],
+  "themes": [
+    {
+      "name": "name",
+      "type": "text",
+      "required": true,
+      "label": "Название",
+      "help": "Название темы для поиска в CMS."
+    },
+    {
+      "name": "museum",
+      "type": "relationship",
+      "relationTo": "museums",
+      "required": true,
+      "label": "Объект",
+      "help": "Объект, для Экспонатов которого применяется тема."
+    },
+    {
+      "name": "slug",
+      "type": "text",
+      "label": "Slug",
+      "readOnly": true,
+      "help": "Стабильный идентификатор темы для Экспоната. Заполняется автоматически и не редактируется."
+    },
+    {
+      "name": "appearance",
+      "type": "select",
+      "label": "Базовая схема",
+      "defaultValue": "light",
+      "options": [
+        {
+          "label": "Светлая",
+          "value": "light"
+        },
+        {
+          "label": "Тёмная",
+          "value": "dark"
+        }
+      ],
+      "help": "Базовый набор цветов интерфейса. Отдельные значения в палитре могут его заменить."
+    },
+    {
+      "name": "colors",
+      "type": "group",
+      "label": "Цвета",
+      "fields": [
+        {
+          "name": "background",
+          "label": "Фон",
+          "type": "text",
+          "format": "hex",
+          "help": "Основной фон интерфейса Экспоната без градиента; фон экранов загрузки и ошибки; фон градиентов и тени прокрутки в витрине.",
+          "placeholder": "#RRGGBB"
+        },
+        {
+          "name": "foreground",
+          "label": "Текст",
+          "type": "text",
+          "format": "hex",
+          "help": "Основной цвет текста: заголовки и текстовые блоки на страницах, активная вкладка меню и текст окна бездействия.",
+          "placeholder": "#RRGGBB"
+        },
+        {
+          "name": "screensaver",
+          "label": "Скринсейвер",
+          "type": "text",
+          "format": "hex",
+          "help": "Цвет заголовка, иконки и текста кнопки на заставке Экспоната.",
+          "placeholder": "#RRGGBB"
+        },
+        {
+          "name": "card",
+          "label": "Карточка",
+          "type": "text",
+          "format": "hex",
+          "help": "Фон карточек меню витрины и окна бездействия.",
+          "placeholder": "#RRGGBB"
+        },
+        {
+          "name": "cardForeground",
+          "label": "Текст карточки",
+          "type": "text",
+          "format": "hex",
+          "help": "Цвет заголовка карточки в меню витрины.",
+          "placeholder": "#RRGGBB"
+        },
+        {
+          "name": "muted",
+          "label": "Приглушённый",
+          "type": "text",
+          "format": "hex",
+          "help": "Фон второстепенных поверхностей, например подложки медиа в карточках и на детальной странице.",
+          "placeholder": "#RRGGBB"
+        },
+        {
+          "name": "mutedForeground",
+          "label": "Текст приглушённого",
+          "type": "text",
+          "format": "hex",
+          "help": "Цвет подзаголовков, подсказок, пустых состояний и элементов полосы прокрутки.",
+          "placeholder": "#RRGGBB"
+        },
+        {
+          "name": "primary",
+          "label": "Основной",
+          "type": "text",
+          "format": "hex",
+          "help": "Основной цвет интерактивных и статусных элементов: слайдера, индикатора активной вкладки, полосы у заголовка заставки и страницы объекта, а также таймера.",
+          "placeholder": "#RRGGBB"
+        },
+        {
+          "name": "primaryForeground",
+          "label": "Текст на основном",
+          "type": "text",
+          "format": "hex",
+          "help": "Цвет текста кнопки «Повторить попытку» на экране ошибки и цифр таймера в окне бездействия.",
+          "placeholder": "#RRGGBB"
+        },
+        {
+          "name": "accent",
+          "label": "Акцент",
+          "type": "text",
+          "format": "hex",
+          "help": "Фон кнопки «Назад» в состояниях наведения и нажатия.",
+          "placeholder": "#RRGGBB"
+        },
+        {
+          "name": "accentForeground",
+          "label": "Текст на акценте",
+          "type": "text",
+          "format": "hex",
+          "help": "Цвет текста и иконки кнопки «Назад» в состояниях наведения и нажатия.",
+          "placeholder": "#RRGGBB"
+        },
+        {
+          "name": "secondary",
+          "label": "Вторичный",
+          "type": "text",
+          "format": "hex",
+          "help": "Обычный фон кнопки «Назад» до наведения или нажатия.",
+          "placeholder": "#RRGGBB"
+        },
+        {
+          "name": "secondaryForeground",
+          "label": "Текст вторичного",
+          "type": "text",
+          "format": "hex",
+          "help": "Обычный цвет текста и иконки кнопки «Назад».",
+          "placeholder": "#RRGGBB"
+        },
+        {
+          "name": "border",
+          "label": "Границы",
+          "type": "text",
+          "format": "hex",
+          "help": "Цвет границ карточек и кнопок, иконки-заглушки карточки и обводки фокуса у всех кнопок.",
+          "placeholder": "#RRGGBB"
+        }
+      ],
+      "help": "Брендовая палитра интерфейса Экспоната. Если цвет не задан, используется значение базовой схемы."
+    },
+    {
+      "name": "gradient",
+      "type": "group",
+      "label": "Градиент",
+      "fields": [
+        {
+          "name": "from",
+          "label": "Начальный цвет",
+          "type": "text",
+          "format": "hex",
+          "help": "Цвет, с которого начинается градиентный фон.",
+          "placeholder": "#RRGGBB"
+        },
+        {
+          "name": "to",
+          "label": "Конечный цвет",
+          "type": "text",
+          "format": "hex",
+          "help": "Цвет, которым заканчивается градиентный фон.",
+          "placeholder": "#RRGGBB"
+        },
+        {
+          "name": "angle",
+          "type": "number",
+          "label": "Угол (°)",
+          "defaultValue": 135,
+          "min": 0,
+          "max": 360
+        }
+      ],
+      "help": "Градиентный фон всего приложения"
+    },
+    {
+      "name": "backgroundImage",
+      "type": "upload",
+      "relationTo": "media",
+      "label": "Фоновое изображение",
+      "help": "Изображение фона интерфейса Экспоната."
+    },
+    {
+      "name": "backgroundFit",
+      "type": "select",
+      "label": "Заполнение фона",
+      "defaultValue": "cover",
+      "options": [
+        {
+          "label": "Заполнить (cover)",
+          "value": "cover"
+        },
+        {
+          "label": "Вписать (contain)",
+          "value": "contain"
+        },
+        {
+          "label": "Плитка (tile)",
+          "value": "tile"
+        },
+        {
+          "label": "По центру",
+          "value": "center"
+        }
+      ],
+      "help": "Как размещать фоновое изображение: заполнить область, вписать целиком, повторять плиткой или выровнять по центру."
+    },
+    {
+      "name": "backgroundOverlay",
+      "type": "group",
+      "label": "Затемнение фона",
+      "fields": [
+        {
+          "name": "color",
+          "label": "Цвет",
+          "type": "text",
+          "format": "hex",
+          "help": "Цвет слоя, который накладывается на фоновое изображение, чтобы текст на витрине и странице объекта оставался читаемым.",
+          "placeholder": "#RRGGBB"
+        },
+        {
+          "name": "opacity",
+          "type": "number",
+          "label": "Непрозрачность (0–1)",
+          "min": 0,
+          "max": 1,
+          "help": "Интенсивность затемнения от 0 до 1: 0 — прозрачный слой, 1 — полностью непрозрачный."
+        }
+      ],
+      "help": "Слой поверх фона, который повышает читаемость текста."
+    },
+    {
+      "name": "inactivityBackgroundImage",
+      "type": "upload",
+      "relationTo": "media",
+      "label": "Фоновое изображение окна бездействия",
+      "help": "Изображение-подложка окна бездействия (на общий фон темы и настройки скринсейвера не влияет)"
+    },
+    {
+      "name": "fontFamily",
+      "type": "text",
+      "label": "Шрифт (CSS font-family)",
+      "readOnly": true,
+      "help": "Системное имя шрифта, выбранного для интерфейса. Заполняется автоматически."
+    },
+    {
+      "name": "fonts",
+      "type": "array",
+      "label": "Шрифты",
+      "fields": [
+        {
+          "name": "file",
+          "type": "upload",
+          "relationTo": "media",
+          "required": true,
+          "label": "Файл шрифта",
+          "help": "Загрузите файл шрифта в поддерживаемом формате."
+        },
+        {
+          "name": "slug",
+          "type": "text",
+          "required": true,
+          "label": "Техническое имя",
+          "readOnly": true,
+          "help": "Имя шрифта, которое используется в CSS. Заполняется автоматически."
+        },
+        {
+          "name": "appliesTo",
+          "type": "select",
+          "hasMany": true,
+          "required": true,
+          "label": "Применяется к",
+          "options": [
+            {
+              "value": "screensaver_title",
+              "label": "Скринсейвер — название"
+            },
+            {
+              "value": "screensaver_button_text",
+              "label": "Скринсейвер — текст кнопки"
+            },
+            {
+              "value": "screensaver_subtitle",
+              "label": "Скринсейвер — подзаголовок"
+            },
+            {
+              "value": "showcase_title",
+              "label": "Витрина — заголовок"
+            },
+            {
+              "value": "showcase_section",
+              "label": "Витрина — раздел"
+            },
+            {
+              "value": "showcase_contact",
+              "label": "Контактная информация"
+            },
+            {
+              "value": "showcase_card_title",
+              "label": "Витрина — заголовок карточки"
+            },
+            {
+              "value": "showcase_card_subtitle",
+              "label": "Витрина — подзаголовок карточки"
+            },
+            {
+              "value": "showcase_item_title",
+              "label": "Страница объекта витрины — заголовок"
+            },
+            {
+              "value": "showcase_item_section",
+              "label": "Страница объекта витрины — раздел"
+            },
+            {
+              "value": "showcase_item_subtitle",
+              "label": "Страница объекта витрины — подзаголовок"
+            },
+            {
+              "value": "showcase_item_text",
+              "label": "Страница объекта витрины — текст"
+            },
+            {
+              "value": "showcase_item_media_title",
+              "label": "Страница объекта витрины — название медиафайла"
+            },
+            {
+              "value": "showcase_item_media_description",
+              "label": "Страница объекта витрины — описание медиафайла"
+            },
+            {
+              "value": "showcase_item_second_screen_text",
+              "label": "Страница объекта витрины — текст об открытии медиафайла на втором экране"
+            },
+            {
+              "value": "showcase_item_quote",
+              "label": "Страница объекта витрины — цитата"
+            },
+            {
+              "value": "showcase_item_h1",
+              "label": "Страница объекта витрины — заголовок H1"
+            },
+            {
+              "value": "showcase_item_h2",
+              "label": "Страница объекта витрины — заголовок H2"
+            },
+            {
+              "value": "showcase_item_h3",
+              "label": "Страница объекта витрины — заголовок H3"
+            },
+            {
+              "value": "showcase_item_h4_h5_h6",
+              "label": "Страница объекта витрины — заголовок H4 (H5 и H6)"
+            },
+            {
+              "value": "showcase_item_checklist",
+              "label": "Страница объекта витрины — список чекбоксом"
+            },
+            {
+              "value": "showcase_item_bullet_list",
+              "label": "Страница объекта витрины — список маркером"
+            },
+            {
+              "value": "showcase_item_numbered_list",
+              "label": "Страница объекта витрины — список нумерацией"
+            },
+            {
+              "value": "fullscreen_media_title",
+              "label": "Полноэкранный просмотр медиафайла — название"
+            },
+            {
+              "value": "fullscreen_media_description",
+              "label": "Полноэкранный просмотр медиафайла — описание"
+            },
+            {
+              "value": "idle_dialog_title",
+              "label": "Окно бездействия — заголовок"
+            },
+            {
+              "value": "idle_dialog_description",
+              "label": "Окно бездействия — описание"
+            },
+            {
+              "value": "other",
+              "label": "Другое (без автопривязки — только через «Произвольный CSS»)"
+            }
+          ],
+          "help": "Элементы интерфейса, в которых используется выбранный шрифт."
+        }
+      ],
+      "help": "Файлы шрифтов и элементы интерфейса, к которым они применяются."
+    },
+    {
+      "name": "radius",
+      "type": "number",
+      "label": "Скругление углов (rem)",
+      "min": 0,
+      "max": 3,
+      "help": "Радиус скругления карточек и элементов интерфейса в rem."
+    },
+    {
+      "name": "customCss",
+      "type": "textarea",
+      "label": "Произвольный CSS",
+      "help": "Дополнительные стили интерфейса Экспоната. Используйте только проверенные правила CSS; они могут переопределить настройки темы. Подключённый в теме шрифт доступен как var(--font-custom-<slug>)."
+    }
+  ],
+  "kiosks": [
+    {
+      "name": "hall",
+      "type": "relationship",
+      "relationTo": "halls",
+      "label": "Локация",
+      "help": "Локация, к которой привязан киоск"
+    },
+    {
+      "name": "mode",
+      "type": "select",
+      "required": true,
+      "label": "Режим работы",
+      "options": [
+        {
+          "label": "Loop (автовоспроизведение)",
+          "value": "loop"
+        },
+        {
+          "label": "Browse (сенсорный выбор)",
+          "value": "browse"
+        },
+        {
+          "label": "Custom",
+          "value": "game"
+        }
+      ],
+      "help": "Режим показа контента: автоматическое воспроизведение, сенсорный выбор или игровая установка."
+    },
+    {
+      "type": "tabs",
+      "tabs": [
+        {
+          "label": "Основное",
+          "description": "Основные параметры: название, расположение, контент и режим работы.",
+          "fields": [
+            {
+              "name": "name",
+              "type": "text",
+              "required": true,
+              "label": "Название",
+              "help": "Название Экспоната, которое показывается в CMS и на панели управления."
+            },
+            {
+              "name": "description",
+              "type": "textarea",
+              "label": "Описание",
+              "help": "Внутренняя заметка о расположении и назначении Экспоната."
+            },
+            {
+              "name": "slug",
+              "type": "text",
+              "label": "Slug",
+              "readOnly": true,
+              "help": "Уникальный идентификатор Экспоната для связи с устройством. Заполняется автоматически."
+            },
+            {
+              "name": "contentPackage",
+              "type": "relationship",
+              "relationTo": "content-packages",
+              "label": "Контент-пакет",
+              "help": "Контент-пакет, который показывается на этом Экспонате."
+            },
+            {
+              "name": "network",
+              "type": "group",
+              "label": "Сетевые настройки",
+              "fields": [
+                {
+                  "name": "ipAddress",
+                  "type": "text",
+                  "label": "IP-адрес",
+                  "help": "Сетевой адрес Экспоната для связи по локальной сети.",
+                  "placeholder": "192.168.1.100"
+                },
+                {
+                  "name": "macAddress",
+                  "type": "text",
+                  "label": "MAC-адрес",
+                  "help": "Физический адрес сетевой карты для пробуждения по сети.",
+                  "placeholder": "00:1A:2B:3C:4D:5E"
+                }
+              ],
+              "help": "Параметры сетевого подключения для управления питанием."
+            }
+          ]
+        },
+        {
+          "label": "Экран",
+          "description": "Параметры экрана и визуального оформления.",
+          "fields": [
+            {
+              "name": "theme",
+              "type": "relationship",
+              "relationTo": "themes",
+              "label": "Тема оформления",
+              "help": "Визуальное оформление интерфейса Экспоната. Если тема не выбрана, используется тема по умолчанию."
+            },
+            {
+              "name": "display",
+              "type": "group",
+              "label": "Настройки экрана",
+              "fields": [
+                {
+                  "name": "resolution",
+                  "type": "text",
+                  "label": "Разрешение",
+                  "defaultValue": "1920x1080",
+                  "help": "Разрешение экрана в пикселях в формате ШИРИНАxВЫСОТА, например 1920x1080. Укажите фактическое разрешение подключённого экрана.",
+                  "placeholder": "1920x1080"
+                },
+                {
+                  "name": "orientation",
+                  "type": "select",
+                  "label": "Ориентация",
+                  "defaultValue": "landscape",
+                  "options": [
+                    {
+                      "label": "Горизонтальная",
+                      "value": "landscape"
+                    },
+                    {
+                      "label": "Вертикальная",
+                      "value": "portrait"
+                    }
+                  ],
+                  "help": "Положение экрана: горизонтальное или вертикальное."
+                },
+                {
+                  "name": "diagonal",
+                  "type": "number",
+                  "label": "Диагональ (дюймы)",
+                  "min": 0,
+                  "help": "Диагональ экрана в дюймах для справки."
+                }
+              ],
+              "help": "Характеристики экрана Экспоната."
+            },
+            {
+              "name": "overrideHardwareValidation",
+              "type": "checkbox",
+              "label": "Игнорировать проверку оборудования",
+              "defaultValue": false,
+              "help": "Разрешить сохранить настройки, даже если оборудование Экспоната не соответствует выбранному режиму. Используйте только для диагностики."
+            },
+            {
+              "name": "branding",
+              "type": "group",
+              "label": "Брендинг",
+              "fields": [
+                {
+                  "name": "logo",
+                  "type": "upload",
+                  "relationTo": "media",
+                  "label": "Логотип",
+                  "help": "Логотип, который показывается на экране Экспоната."
+                },
+                {
+                  "name": "showLogo",
+                  "type": "checkbox",
+                  "label": "Показывать логотип",
+                  "defaultValue": true,
+                  "help": "Включите, чтобы показывать логотип на экране Экспоната."
+                }
+              ],
+              "help": "Элементы визуального оформления Экспоната."
+            },
+            {
+              "type": "collapsible",
+              "label": "Изображения состояний",
+              "fields": [
+                {
+                  "name": "onImage",
+                  "type": "upload",
+                  "relationTo": "media",
+                  "label": "Изображение — включено",
+                  "help": "Изображение, которое показывается, когда Экспонат включён."
+                },
+                {
+                  "name": "offImage",
+                  "type": "upload",
+                  "relationTo": "media",
+                  "label": "Изображение — выключено",
+                  "help": "Изображение, которое показывается, когда Экспонат выключен."
+                },
+                {
+                  "name": "softwareOffImage",
+                  "type": "upload",
+                  "relationTo": "media",
+                  "label": "Изображение — включён без ПО",
+                  "help": "Изображение, которое показывается, когда на Экспонате не запущено ПО."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Настройки",
+          "description": "Поведение Экспоната при простое и параметры воспроизведения.",
+          "fields": [
+            {
+              "name": "defaultState",
+              "type": "group",
+              "label": "Состояние по умолчанию",
+              "fields": [
+                {
+                  "name": "idleTimeoutSeconds",
+                  "type": "number",
+                  "label": "Таймаут бездействия (сек)",
+                  "defaultValue": 120,
+                  "min": 1,
+                  "max": 600
+                },
+                {
+                  "name": "inactivityWarningDurationSeconds",
+                  "type": "number",
+                  "label": "Окно бездействия — длительность (сек)",
+                  "min": 0,
+                  "max": 300,
+                  "help": "За сколько секунд до возврата в режим ожидания показывать окно с обратным отсчётом. 0 — не показывать окно, пусто — 30 секунд по умолчанию."
+                },
+                {
+                  "name": "volume",
+                  "type": "number",
+                  "label": "Громкость (%)",
+                  "min": 0,
+                  "max": 100,
+                  "defaultValue": 80,
+                  "help": "Громкость воспроизведения от 0 до 100 процентов."
+                }
+              ],
+              "help": "Поведение Экспоната при простое и запуске."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "hideInGuideApp",
+      "type": "checkbox",
+      "label": "Скрыть в приложении планшета",
+      "defaultValue": false,
+      "help": "Скрыть Экспонат из списка в приложении экскурсовода. Экспонат остаётся доступным в CMS."
+    },
+    {
+      "name": "includeInPowerOn",
+      "type": "checkbox",
+      "label": "Участвует во «Включить всё»",
+      "defaultValue": true
+    },
+    {
+      "name": "includeInPowerOff",
+      "type": "checkbox",
+      "label": "Участвует в «Выключить всё»",
+      "defaultValue": true
+    },
+    {
+      "name": "localization",
+      "type": "group",
+      "label": "Локализация",
+      "fields": [
+        {
+          "name": "availableLocales",
+          "type": "select",
+          "hasMany": true,
+          "label": "Доступные языки",
+          "defaultValue": [
+            "ru"
+          ],
+          "options": [
+            {
+              "label": "Русский",
+              "value": "ru"
+            },
+            {
+              "label": "English",
+              "value": "en"
+            }
+          ]
+        },
+        {
+          "name": "defaultLocale",
+          "type": "select",
+          "label": "Язык по умолчанию",
+          "defaultValue": "ru",
+          "options": [
+            {
+              "label": "Русский",
+              "value": "ru"
+            },
+            {
+              "label": "English",
+              "value": "en"
+            }
+          ]
+        },
+        {
+          "name": "allowVisitorSwitch",
+          "type": "checkbox",
+          "label": "Посетитель может менять язык",
+          "defaultValue": false
+        }
+      ]
+    },
+    {
+      "name": "state",
+      "type": "group",
+      "label": "Состояние",
+      "fields": [
+        {
+          "name": "status",
+          "type": "select",
+          "label": "Статус подключения",
+          "defaultValue": "offline",
+          "options": [
+            {
+              "label": "Онлайн",
+              "value": "online"
+            },
+            {
+              "label": "Оффлайн",
+              "value": "offline"
+            },
+            {
+              "label": "Ошибка",
+              "value": "error"
+            },
+            {
+              "label": "Обновление ПО",
+              "value": "updating"
+            }
+          ],
+          "readOnly": true
+        },
+        {
+          "name": "lastHeartbeat",
+          "type": "date",
+          "label": "Последний heartbeat",
+          "readOnly": true
+        },
+        {
+          "name": "syncStatus",
+          "type": "select",
+          "label": "Статус синхронизации",
+          "defaultValue": "pending",
+          "options": [
+            {
+              "label": "Синхронизирован",
+              "value": "synced"
+            },
+            {
+              "label": "Ожидает",
+              "value": "pending"
+            },
+            {
+              "label": "Синхронизация...",
+              "value": "syncing"
+            },
+            {
+              "label": "Ошибка",
+              "value": "error"
+            }
+          ]
+        },
+        {
+          "name": "contentVersion",
+          "type": "text",
+          "label": "Версия контента"
+        },
+        {
+          "name": "lastSyncAt",
+          "type": "date",
+          "label": "Последняя синхронизация"
+        }
+      ],
+      "help": "Обновляется автоматически киоском через MQTT"
+    },
+    {
+      "name": "power",
+      "type": "group",
+      "label": "Управление питанием",
+      "fields": [
+        {
+          "name": "desiredPowerState",
+          "type": "select",
+          "label": "Желаемое состояние",
+          "defaultValue": "on",
+          "options": [
+            {
+              "label": "Включен",
+              "value": "on"
+            },
+            {
+              "label": "Выключен",
+              "value": "off"
+            }
+          ],
+          "help": "Целевое состояние питания"
+        },
+        {
+          "name": "pendingCommand",
+          "type": "group",
+          "label": "Ожидающая команда",
+          "fields": [
+            {
+              "name": "type",
+              "type": "select",
+              "label": "Тип команды",
+              "options": [
+                {
+                  "label": "Нет",
+                  "value": "none"
+                },
+                {
+                  "label": "Включение",
+                  "value": "power_on"
+                },
+                {
+                  "label": "Выключение",
+                  "value": "power_off"
+                },
+                {
+                  "label": "Перезагрузка",
+                  "value": "reboot"
+                }
+              ],
+              "defaultValue": "none"
+            },
+            {
+              "name": "issuedAt",
+              "type": "date",
+              "label": "Время команды"
+            },
+            {
+              "name": "issuedBy",
+              "type": "relationship",
+              "relationTo": "users",
+              "label": "Кто отправил"
+            }
+          ],
+          "help": "Для UI: \"Включается...\", \"Выключается...\""
+        }
+      ]
+    },
+    {
+      "name": "playbackState",
+      "type": "group",
+      "label": "Состояние воспроизведения",
+      "fields": [
+        {
+          "name": "status",
+          "type": "select",
+          "label": "Статус",
+          "defaultValue": "screensaver",
+          "options": [
+            {
+              "label": "Скринсейвер",
+              "value": "screensaver"
+            },
+            {
+              "label": "Воспроизведение",
+              "value": "playing"
+            },
+            {
+              "label": "Пауза",
+              "value": "paused"
+            },
+            {
+              "label": "Остановлен",
+              "value": "stopped"
+            }
+          ]
+        },
+        {
+          "name": "currentMediaId",
+          "type": "text",
+          "label": "ID текущего медиа"
+        },
+        {
+          "name": "position",
+          "type": "number",
+          "label": "Позиция (сек)"
+        },
+        {
+          "name": "currentLocale",
+          "type": "text",
+          "label": "Текущий язык",
+          "defaultValue": "ru"
+        },
+        {
+          "name": "currentMedia",
+          "type": "group",
+          "label": "Текущее медиа",
+          "fields": [
+            {
+              "name": "duration",
+              "type": "number",
+              "label": "Длительность (сек)"
+            }
+          ],
+          "help": "Длительность текущего медиа"
+        }
+      ],
+      "help": "Обновляется в реальном времени через MQTT"
+    },
+    {
+      "name": "accessibility",
+      "type": "group",
+      "label": "Настройки доступности",
+      "fields": [
+        {
+          "name": "fontSizeMultiplier",
+          "type": "select",
+          "label": "Размер шрифта",
+          "defaultValue": "1.0",
+          "options": [
+            {
+              "label": "Обычный",
+              "value": "1.0"
+            },
+            {
+              "label": "Средний (125%)",
+              "value": "1.25"
+            },
+            {
+              "label": "Крупный (150%)",
+              "value": "1.5"
+            }
+          ]
+        },
+        {
+          "name": "maxVolume",
+          "type": "number",
+          "label": "Максимальная громкость (%)",
+          "defaultValue": 90,
+          "min": 50,
+          "max": 100
+        },
+        {
+          "name": "showSubtitles",
+          "type": "checkbox",
+          "label": "Показывать субтитры по умолчанию",
+          "defaultValue": false
+        }
+      ],
+      "help": "Для посетителей с особыми потребностями"
+    },
+    {
+      "name": "monitoring",
+      "type": "group",
+      "label": "Мониторинг",
+      "fields": [
+        {
+          "name": "maintenanceUntil",
+          "type": "date",
+          "label": "Обслуживание до",
+          "help": "Наследуется объектами внутри этой области"
+        }
+      ],
+      "help": "Окно обслуживания скрывает уведомления, но сохраняет инциденты в журнале"
+    },
+    {
+      "name": "diagnostics",
+      "type": "group",
+      "label": "Диагностика",
+      "fields": [
+        {
+          "name": "appVersion",
+          "type": "text",
+          "label": "Версия приложения",
+          "readOnly": true,
+          "help": "Версия ПО, которую Экспонат сообщает о себе. Обновляется автоматически."
+        },
+        {
+          "name": "diskFreeGB",
+          "type": "number",
+          "label": "Свободно на диске (ГБ)"
+        },
+        {
+          "name": "uptimeSeconds",
+          "type": "number",
+          "label": "Uptime (сек)"
+        }
+      ],
+      "help": "Диагностические данные, которые Экспонат автоматически сообщает о себе. Все значения доступны только для чтения."
+    },
+    {
+      "name": "hardware",
+      "type": "json",
+      "label": "Оборудование (сообщённое)",
+      "readOnly": true,
+      "help": "Оборудование, переданное Экспонатом. Значение заполняется автоматически и доступно только для чтения."
+    },
+    {
+      "name": "configDrift",
+      "type": "json",
+      "label": "Расхождения конфигурации",
+      "readOnly": true,
+      "help": "Отличия настроек от фактических характеристик Экспоната. Проверьте режим и разрешение."
+    }
+  ],
+  "packages": [
+    {
+      "name": "name",
+      "type": "text",
+      "required": true,
+      "label": "Название",
+      "help": "Название для поиска в CMS. Посетителю это значение не показывается."
+    },
+    {
+      "name": "contentHash",
+      "type": "text",
+      "label": "Контрольная сумма контента",
+      "readOnly": true,
+      "help": "Заполняется автоматически после сохранения и доступно только для чтения. Редактору не нужно изменять это значение."
+    },
+    {
+      "name": "screensaver",
+      "type": "group",
+      "label": "Скринсейвер",
+      "fields": [
+        {
+          "name": "enabled",
+          "type": "checkbox",
+          "label": "Включить скринсейвер",
+          "defaultValue": true,
+          "help": "Включает заставку после бездействия"
+        },
+        {
+          "name": "media",
+          "type": "relationship",
+          "relationTo": "media",
+          "hasMany": true,
+          "label": "Медиаконтент, который используется в качестве фона скринсейвера",
+          "help": "Выберите один файл: изображение остается на экране, видео воспроизводится циклично. Можно выбрать только один медиафайл"
+        },
+        {
+          "name": "title",
+          "type": "richText",
+          "label": "Заголовок",
+          "help": "Текст заставки. Показывается посетителю на Экспонате"
+        },
+        {
+          "name": "subtitle",
+          "type": "richText",
+          "label": "Подзаголовок",
+          "help": "Дополнительный текст под заголовком. Показывается посетителю на Экспонате"
+        },
+        {
+          "name": "showStartButton",
+          "type": "checkbox",
+          "label": "Показывать кнопку «Начать»",
+          "defaultValue": true
+        },
+        {
+          "name": "startButtonText",
+          "type": "richText",
+          "label": "Текст кнопки",
+          "help": "Подпись кнопки на заставке. Например: «Начать экскурсию». Поле доступно, если включен показ кнопки"
+        },
+        {
+          "name": "showTransitionAnimation",
+          "type": "checkbox",
+          "label": "Анимация перехода",
+          "defaultValue": true,
+          "help": "Включите видео-анимацию перехода. Используйте WebM-ролик с alpha-каналом"
+        },
+        {
+          "name": "transitionVideo",
+          "type": "relationship",
+          "relationTo": "media",
+          "hasMany": false,
+          "label": "Видео перехода",
+          "help": "WebM-ролик с alpha-каналом. Видео отображается на весь экран и в момент переключения должно полностью перекрывать его"
+        },
+        {
+          "name": "transitionAt",
+          "type": "number",
+          "label": "Момент переключения (сек.)",
+          "min": 0,
+          "help": "Секунда, когда ролик полностью перекрывает экран. Если момент не задан, переход выполняется после окончания ролика"
+        }
+      ],
+      "help": "Отображается на экране Экспоната в режиме ожидания"
+    },
+    {
+      "type": "tabs",
+      "tabs": [
+        {
+          "label": "Browse",
+          "description": "Настройка экранов и карточек, которые посетитель выбирает на Экспонате в режиме Browse",
+          "fields": [
+            {
+              "name": "catalogLayout",
+              "type": "json",
+              "label": "Структура витрины"
+            },
+            {
+              "name": "customCatalogLayout",
+              "type": "json",
+              "label": "Кастомная структура витрины",
+              "help": "Нестандартная структура меню, которая заменяет обычную структуру вкладок, строк и карточек. Используйте только для согласованной индивидуальной раскладки"
+            },
+            {
+              "name": "menuItems",
+              "type": "array",
+              "label": "Объекты витрины",
+              "fields": [
+                {
+                  "name": "title",
+                  "type": "richText",
+                  "required": true,
+                  "label": "Заголовок",
+                  "help": "Заголовок отображается в карточке меню и на экране галереи. Ограничение — до 40 символов"
+                },
+                {
+                  "name": "itemId",
+                  "type": "text",
+                  "required": true,
+                  "label": "ID",
+                  "readOnly": true,
+                  "help": "Автоматически сгенерированный идентификатор для указания расположения объекта витрины в поле «Структура витрины»"
+                },
+                {
+                  "name": "shortTitle",
+                  "type": "richText",
+                  "label": "Короткий заголовок",
+                  "help": "Отображается вместо поля «Заголовок» в строке из 4 и более карточек. Если поле пустое, используется значение из поля «Заголовок». Ограничение — до 15 символов"
+                },
+                {
+                  "name": "subtitle",
+                  "type": "richText",
+                  "label": "Подзаголовок",
+                  "help": "Подзаголовок отображается под заголовком в карточке меню и на экране галереи. Ограничение — до 80 символов"
+                },
+                {
+                  "name": "shortSubtitle",
+                  "type": "richText",
+                  "label": "Короткий подзаголовок",
+                  "help": "Отображается вместо поля «Подзаголовок» в строке из 4 и более карточек. Если поле пустое, используется значение из поля «Подзаголовок». Ограничение — до 30 символов"
+                },
+                {
+                  "name": "description",
+                  "type": "richText",
+                  "label": "Описание"
+                },
+                {
+                  "name": "thumbnail",
+                  "type": "upload",
+                  "relationTo": "media",
+                  "label": "Изображение карточки",
+                  "help": "Изображение карточки меню. Выберите медиафайл, который помогает посетителю понять содержание экрана"
+                },
+                {
+                  "name": "contentType",
+                  "type": "select",
+                  "required": true,
+                  "label": "Тип контента",
+                  "options": [
+                    {
+                      "label": "Видео",
+                      "value": "video"
+                    },
+                    {
+                      "label": "Галерея",
+                      "value": "showcase"
+                    },
+                    {
+                      "label": "Кнопка",
+                      "value": "button"
+                    }
+                  ],
+                  "help": "Определяет страницу, которая открывается при нажатии на карточку. Вариант «Галерея» открывает детальную страницу"
+                },
+                {
+                  "name": "blockDurationSeconds",
+                  "type": "number",
+                  "label": "Продолжительность блокировки",
+                  "defaultValue": 0,
+                  "min": 0
+                },
+                {
+                  "name": "video",
+                  "type": "relationship",
+                  "relationTo": "media",
+                  "hasMany": true,
+                  "label": "Видео витрины",
+                  "help": "Видео для экрана карточки. Файлы воспроизводятся в порядке списка"
+                },
+                {
+                  "name": "article",
+                  "type": "relationship",
+                  "relationTo": "articles",
+                  "label": "Статья"
+                },
+                {
+                  "name": "showcaseVideo",
+                  "type": "upload",
+                  "relationTo": "media",
+                  "label": "Видео-обложка галереи",
+                  "help": "Показывается при открытии детальной страницы карточки"
+                },
+                {
+                  "name": "showcaseItems",
+                  "type": "array",
+                  "label": "Объекты витрины",
+                  "fields": [
+                    {
+                      "name": "title",
+                      "type": "richText",
+                      "required": true,
+                      "label": "Заголовок",
+                      "help": "До 40 символов"
+                    },
+                    {
+                      "name": "description",
+                      "type": "text",
+                      "maxLength": 70,
+                      "label": "Описание",
+                      "help": "До 70 символов. Отображается под медиа на детальной странице"
+                    },
+                    {
+                      "name": "image",
+                      "type": "upload",
+                      "relationTo": "media",
+                      "label": "Изображение"
+                    },
+                    {
+                      "name": "additionalImages",
+                      "type": "relationship",
+                      "relationTo": "media",
+                      "hasMany": true,
+                      "label": "Дополнительные изображения"
+                    },
+                    {
+                      "name": "video",
+                      "type": "relationship",
+                      "relationTo": "media",
+                      "label": "Видео"
+                    }
+                  ]
+                },
+                {
+                  "name": "metadata",
+                  "type": "json",
+                  "label": "Метаданные",
+                  "help": "Технический JSON для расширений. Не показывается посетителю напрямую"
+                },
+                {
+                  "name": "detailBlocks",
+                  "type": "blocks",
+                  "label": "Контент детальной страницы галереи",
+                  "blocks": [
+                    {
+                      "slug": "image-block",
+                      "labels": {
+                        "singular": "Изображение",
+                        "plural": "Изображения"
+                      },
+                      "fields": [
+                        {
+                          "name": "blockId",
+                          "type": "text",
+                          "label": "ID блока",
+                          "readOnly": true
+                        },
+                        {
+                          "name": "image",
+                          "type": "upload",
+                          "relationTo": "media",
+                          "required": true,
+                          "label": "Изображение"
+                        },
+                        {
+                          "name": "caption",
+                          "type": "text",
+                          "label": "Подпись"
+                        }
+                      ],
+                      "label": "Изображение"
+                    },
+                    {
+                      "slug": "text-block",
+                      "labels": {
+                        "singular": "Текст",
+                        "plural": "Тексты"
+                      },
+                      "fields": [
+                        {
+                          "name": "blockId",
+                          "type": "text",
+                          "label": "ID блока",
+                          "readOnly": true
+                        },
+                        {
+                          "name": "richText",
+                          "type": "richText",
+                          "required": true,
+                          "label": "Текст"
+                        }
+                      ],
+                      "label": "Текст"
+                    },
+                    {
+                      "slug": "video-block",
+                      "labels": {
+                        "singular": "Видео",
+                        "plural": "Видео"
+                      },
+                      "fields": [
+                        {
+                          "name": "blockId",
+                          "type": "text",
+                          "label": "ID блока",
+                          "readOnly": true
+                        },
+                        {
+                          "name": "video",
+                          "type": "upload",
+                          "relationTo": "media",
+                          "required": true,
+                          "label": "Видео"
+                        },
+                        {
+                          "name": "title",
+                          "type": "text",
+                          "label": "Заголовок"
+                        }
+                      ],
+                      "label": "Видео"
+                    },
+                    {
+                      "slug": "button-block",
+                      "labels": {
+                        "singular": "Кнопка",
+                        "plural": "Кнопки"
+                      },
+                      "fields": [
+                        {
+                          "name": "blockId",
+                          "type": "text",
+                          "label": "ID блока",
+                          "readOnly": true
+                        },
+                        {
+                          "name": "name",
+                          "type": "richText",
+                          "required": true,
+                          "label": "Название"
+                        },
+                        {
+                          "name": "description",
+                          "type": "richText",
+                          "label": "Описание"
+                        },
+                        {
+                          "name": "blockDurationSeconds",
+                          "type": "number",
+                          "label": "Продолжительность блокировки",
+                          "defaultValue": 0,
+                          "min": 0
+                        }
+                      ],
+                      "label": "Кнопка"
+                    }
+                  ],
+                  "help": "Добавьте блоки детальной страницы и расположите их в порядке показа: изображение, текст, видео или кнопка",
+                  "singular": "контент"
+                }
+              ],
+              "help": "Добавьте карточки, которые будут доступны посетителю в меню. Порядок карточек настраивается в поле «Меню»",
+              "singular": "Объект витрины"
+            },
+            {
+              "name": "menuSettings",
+              "type": "group",
+              "label": "Настройки меню",
+              "fields": [
+                {
+                  "name": "title",
+                  "type": "text",
+                  "label": "Заголовок меню",
+                  "help": "Заголовок меню, который показывается посетителю на экране Экспоната"
+                }
+              ],
+              "help": "Настройки отображения меню Экспоната"
+            }
+          ]
+        },
+        {
+          "label": "Loop",
+          "description": "Медиа для автоматического воспроизведения на Экспонате: файлы идут по порядку и повторяются по кругу",
+          "fields": [
+            {
+              "name": "playlist",
+              "type": "group",
+              "label": " ",
+              "fields": [
+                {
+                  "name": "items",
+                  "type": "relationship",
+                  "relationTo": "media",
+                  "hasMany": true,
+                  "label": "Медиафайлы",
+                  "help": "Добавьте файлы для режима Loop и перетащите строки, чтобы изменить порядок воспроизведения на Экспонате"
+                },
+                {
+                  "name": "autoAdvanceDelaySeconds",
+                  "type": "number",
+                  "label": "Задержка между элементами (сек)",
+                  "defaultValue": 0,
+                  "help": "Пауза между файлами плейлиста в секундах"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Custom",
+          "description": "Настройка игровых материалов: включение игры, порядок экранов и библиотека объектов, которые использует игровое приложение",
+          "fields": [
+            {
+              "name": "games",
+              "type": "group",
+              "label": false,
+              "fields": [
+                {
+                  "name": "enabled",
+                  "type": "checkbox",
+                  "label": "Включить игровой контент",
+                  "defaultValue": false,
+                  "help": "Передает игровые материалы на Экспонат. Если флажок снят, объекты игры не используются"
+                },
+                {
+                  "name": "structureJson",
+                  "type": "json",
+                  "label": "Структура отображения",
+                  "help": "Необязательная последовательность экранов игры в JSON. Если поле пустое, игровые объекты с флажком «Использовать в игре» идут в порядке списка"
+                },
+                {
+                  "name": "objects",
+                  "type": "array",
+                  "label": "Объекты игры",
+                  "fields": [
+                    {
+                      "name": "objectId",
+                      "type": "text",
+                      "required": true,
+                      "label": "ID объекта",
+                      "help": "ID используется для ссылки из структуры отображения"
+                    },
+                    {
+                      "name": "objectType",
+                      "type": "select",
+                      "required": true,
+                      "label": "Тип объекта",
+                      "options": [
+                        {
+                          "label": "Платок — игра «Имя»",
+                          "value": "scarf_names"
+                        },
+                        {
+                          "label": "Платок — игра «Раскрась платок»",
+                          "value": "scarf_coloring"
+                        },
+                        {
+                          "label": "Произвольный контент",
+                          "value": "freeform"
+                        }
+                      ],
+                      "help": "Тип определяет доступные поля объекта и приложение, которое использует эти данные"
+                    },
+                    {
+                      "name": "title",
+                      "type": "text",
+                      "label": "Название",
+                      "help": "Название игрового объекта"
+                    },
+                    {
+                      "name": "author",
+                      "type": "text",
+                      "label": "Автор",
+                      "help": "Имя автора или создателя материала"
+                    },
+                    {
+                      "name": "difficulty",
+                      "type": "select",
+                      "label": "Сложность",
+                      "options": [
+                        {
+                          "label": "Просто",
+                          "value": "easy"
+                        },
+                        {
+                          "label": "Сложно",
+                          "value": "hard"
+                        }
+                      ],
+                      "help": "Сложность задания: «Просто» или «Сложно»"
+                    },
+                    {
+                      "name": "image",
+                      "type": "upload",
+                      "relationTo": "media",
+                      "label": "Изображение",
+                      "help": "Изображение игрового объекта. Для игры «Раскрась платок» используется как демонстрационное изображение"
+                    },
+                    {
+                      "name": "wordGroups",
+                      "type": "array",
+                      "label": "Слова по слотам",
+                      "fields": [
+                        {
+                          "name": "correctWord",
+                          "type": "text",
+                          "required": true,
+                          "label": "Правильное слово",
+                          "help": "Правильное слово для этой позиции"
+                        },
+                        {
+                          "name": "words",
+                          "type": "array",
+                          "required": true,
+                          "label": "Обманки",
+                          "fields": [
+                            {
+                              "name": "word",
+                              "type": "text",
+                              "required": true,
+                              "label": "Слово"
+                            }
+                          ],
+                          "help": "Неправильные варианты ответа для этой позиции"
+                        }
+                      ],
+                      "help": "Для каждой позиции укажите правильное слово и неправильные варианты ответа"
+                    },
+                    {
+                      "name": "layers",
+                      "type": "array",
+                      "label": "Слои",
+                      "fields": [
+                        {
+                          "name": "maskImage",
+                          "type": "upload",
+                          "relationTo": "media",
+                          "required": true,
+                          "label": "Картинка слоя",
+                          "help": "Изображение слоя. Первый слой находится снизу"
+                        }
+                      ],
+                      "help": "Первый слой находится снизу"
+                    },
+                    {
+                      "name": "description",
+                      "type": "textarea",
+                      "label": "Описание",
+                      "help": "Описание объекта"
+                    },
+                    {
+                      "name": "metadata",
+                      "type": "json",
+                      "label": "Дополнительные данные",
+                      "help": "Дополнительный JSON, в котором на файлы из списка медиа ссылаются по полю «Ключ»"
+                    },
+                    {
+                      "name": "media",
+                      "type": "array",
+                      "label": "Дополнительные медиа",
+                      "fields": [
+                        {
+                          "name": "key",
+                          "type": "text",
+                          "required": true,
+                          "label": "Ключ",
+                          "readOnly": true,
+                          "help": "Выдаётся системой. По этому ключу на файл ссылаются из JSON"
+                        },
+                        {
+                          "name": "file",
+                          "type": "upload",
+                          "relationTo": "media",
+                          "required": true,
+                          "label": "Файл",
+                          "help": "Медиафайл для игры"
+                        }
+                      ],
+                      "help": "Файлы, которые игровое приложение может использовать в объекте. Ключ каждого файла создается системой",
+                      "singular": "Медиафайл"
+                    },
+                    {
+                      "name": "isActive",
+                      "type": "checkbox",
+                      "label": "Использовать в игре",
+                      "defaultValue": true,
+                      "help": "Добавить объект в игру. Снятый флажок исключает его из игры"
+                    }
+                  ],
+                  "help": "Библиотека игровых объектов. В игру попадают только объекты с флажком «Использовать в игре»",
+                  "singular": "Объект игры"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Папка экскурсовода",
+          "description": "Медиаконтент, доступный к воспроизведению на киоске только с планшета экскурсовода",
+          "fields": [
+            {
+              "name": "guideContent",
+              "type": "group",
+              "label": " ",
+              "fields": [
+                {
+                  "name": "items",
+                  "type": "relationship",
+                  "relationTo": "media",
+                  "hasMany": true,
+                  "label": "Медиафайлы",
+                  "help": "Эти файлы можно запускать на Экспонате только из приложения экскурсовода на планшете"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "media": [
+    {
+      "name": "title",
+      "type": "text",
+      "label": "Название",
+      "help": "Название медиафайла для поиска и выбора в контенте."
+    },
+    {
+      "name": "description",
+      "type": "textarea",
+      "label": "Описание",
+      "help": "Внутренняя заметка о содержании и назначении файла."
+    },
+    {
+      "name": "durationSeconds",
+      "type": "number",
+      "label": "Длительность (сек)",
+      "readOnly": true,
+      "help": "Заполняется автоматически для видео и аудио и доступно только для чтения."
+    },
+    {
+      "name": "localizedFiles",
+      "type": "array",
+      "label": "Локализованные файлы",
+      "fields": [
+        {
+          "name": "locale",
+          "type": "select",
+          "required": true,
+          "label": "Язык",
+          "options": [
+            {
+              "label": "Русский",
+              "value": "ru"
+            },
+            {
+              "label": "English",
+              "value": "en"
+            }
+          ],
+          "help": "Язык загруженной версии медиафайла."
+        },
+        {
+          "name": "file",
+          "type": "upload",
+          "relationTo": "media",
+          "required": true,
+          "label": "Файл",
+          "help": "Файл с озвучкой или видеорядом для выбранного языка."
+        }
+      ],
+      "help": "Версии файла для разных языков. Добавьте отдельный файл, если отличается озвучка или видеоряд."
+    },
+    {
+      "name": "subtitles",
+      "type": "array",
+      "label": "Субтитры",
+      "fields": [
+        {
+          "name": "locale",
+          "type": "select",
+          "required": true,
+          "label": "Язык",
+          "options": [
+            {
+              "label": "Русский",
+              "value": "ru"
+            },
+            {
+              "label": "English",
+              "value": "en"
+            }
+          ]
+        },
+        {
+          "name": "srtFile",
+          "type": "upload",
+          "relationTo": "media",
+          "required": true,
+          "label": "SRT файл",
+          "help": "Файл субтитров в формате SRT. Таймкоды должны соответствовать видео."
+        }
+      ],
+      "help": "Субтитры для видео. Добавьте SRT-файл и укажите язык субтитров."
+    },
+    {
+      "name": "checksum",
+      "type": "text",
+      "readOnly": true,
+      "help": "Контрольная сумма файла. Заполняется автоматически и используется для проверки целостности при загрузке и доставке."
+    },
+    {
+      "name": "deliveredChecksum",
+      "type": "text",
+      "readOnly": true,
+      "help": "Контрольная сумма файла. Заполняется автоматически и используется для проверки целостности при загрузке и доставке."
+    },
+    {
+      "name": "filename",
+      "type": "text",
+      "label": "Название файла",
+      "readOnly": true,
+      "help": "Заполняется автоматически после загрузки и доступно только для чтения."
+    },
+    {
+      "name": "mimeType",
+      "type": "text",
+      "label": "Тип",
+      "readOnly": true,
+      "help": "Заполняется автоматически и доступно только для чтения."
+    },
+    {
+      "name": "filesize",
+      "type": "number",
+      "label": "Размер файла",
+      "readOnly": true,
+      "help": "Исходное значение хранится в байтах; в интерфейсе при возможности показывается в удобных единицах. Заполняется автоматически после загрузки и доступно только для чтения."
+    },
+    {
+      "name": "width",
+      "type": "number",
+      "label": "Ширина",
+      "readOnly": true,
+      "help": "Заполняется автоматически и доступно только для чтения."
+    },
+    {
+      "name": "height",
+      "type": "number",
+      "label": "Высота",
+      "readOnly": true,
+      "help": "Заполняется автоматически и доступно только для чтения."
+    }
+  ],
+  "articles": [
+    {
+      "name": "title",
+      "type": "text",
+      "required": true,
+      "label": "Заголовок"
+    },
+    {
+      "name": "content",
+      "type": "richText",
+      "required": true,
+      "label": "Содержимое"
+    },
+    {
+      "name": "inlineMedia",
+      "type": "array",
+      "label": "Встроенные медиа",
+      "fields": [
+        {
+          "name": "media",
+          "type": "upload",
+          "relationTo": "media",
+          "required": true,
+          "label": "Медиа"
+        },
+        {
+          "name": "position",
+          "type": "number",
+          "label": "После абзаца",
+          "defaultValue": 0
+        },
+        {
+          "name": "caption",
+          "type": "text",
+          "label": "Подпись"
+        }
+      ]
+    }
+  ],
+  "users": [
+    {
+      "name": "name",
+      "type": "text",
+      "required": true,
+      "label": "Имя",
+      "help": "Имя сотрудника, которое показывается в интерфейсе CMS."
+    },
+    {
+      "name": "phone",
+      "type": "text",
+      "label": "Телефон"
+    },
+    {
+      "name": "role",
+      "type": "select",
+      "required": true,
+      "label": "Роль",
+      "defaultValue": "guide",
+      "options": [
+        {
+          "label": "Администратор",
+          "value": "admin"
+        },
+        {
+          "label": "Экскурсовод",
+          "value": "guide"
+        }
+      ],
+      "help": "Роль определяет права доступа сотрудника в CMS."
+    },
+    {
+      "name": "museums",
+      "type": "relationship",
+      "relationTo": "museums",
+      "hasMany": true,
+      "label": "Доступ к объектам",
+      "help": "Объекты, к которым у сотрудника есть доступ."
+    },
+    {
+      "name": "mustChangePassword",
+      "type": "checkbox",
+      "label": "Требуется смена пароля",
+      "defaultValue": true
+    }
+  ]
+}

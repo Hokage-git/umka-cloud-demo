@@ -1,0 +1,1731 @@
+{
+  "createdAt": "2026-11-30T07:39:09.760Z",
+  "workspace": {
+    "selectedId": "city",
+    "museums": [
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "city",
+        "id": "city",
+        "name": "Музей истории города",
+        "slug": "city-history",
+        "address": "Пермь, ул. Музейная, 12",
+        "timezone": "Asia/Yekaterinburg",
+        "closedSchedule": {
+          "open": "10:00",
+          "close": "19:00",
+          "days": [
+            {
+              "id": "city-sat",
+              "day": "sat",
+              "open": "10:00",
+              "close": "20:00"
+            }
+          ]
+        },
+        "settings": {
+          "defaultIdleTimeout": 120,
+          "defaultVolume": 60
+        }
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "orbit",
+        "id": "orbit",
+        "name": "Музей науки «Орбита»",
+        "slug": "science-orbit",
+        "address": "Демонстрационная площадка, Пермь",
+        "timezone": "Asia/Yekaterinburg",
+        "closedSchedule": {
+          "open": "11:00",
+          "close": "20:00",
+          "days": [
+            {
+              "id": "orbit-sun",
+              "day": "sun",
+              "open": "10:00",
+              "close": "18:00"
+            }
+          ]
+        },
+        "settings": {
+          "defaultIdleTimeout": 90,
+          "defaultVolume": 45
+        }
+      }
+    ],
+    "halls": [
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "city",
+        "id": "building",
+        "name": "Главный корпус",
+        "level": "1",
+        "parentHall": "",
+        "sortOrder": 0,
+        "description": "Постоянная экспозиция и временные выставки."
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "city",
+        "id": "ground",
+        "name": "1 этаж",
+        "level": "2",
+        "parentHall": "building",
+        "sortOrder": 1,
+        "description": "Входная зона, кассы и зал истории города."
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "city",
+        "id": "entry",
+        "name": "Входная зона",
+        "level": "3",
+        "parentHall": "ground",
+        "sortOrder": 2,
+        "description": "Стойка информации, карта залов и экран с приветствием."
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "city",
+        "id": "history",
+        "name": "Зал истории",
+        "level": "3",
+        "parentHall": "ground",
+        "sortOrder": 3,
+        "description": "Предметы повседневной жизни и истории из музейных фондов."
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "city",
+        "id": "upper",
+        "name": "2 этаж",
+        "level": "2",
+        "parentHall": "building",
+        "sortOrder": 4,
+        "description": "Временные выставки и открытая мастерская."
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "city",
+        "id": "special",
+        "name": "Зал временных выставок",
+        "level": "3",
+        "parentHall": "upper",
+        "sortOrder": 5,
+        "description": "Сменные выставки и интерактивные задания."
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "city",
+        "id": "workshop",
+        "name": "Открытая мастерская",
+        "level": "3",
+        "parentHall": "upper",
+        "sortOrder": 6,
+        "description": "Пространство для занятий и встреч с хранителями."
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "orbit",
+        "id": "orbit-building",
+        "name": "Научный корпус",
+        "level": "1",
+        "parentHall": "",
+        "sortOrder": 10,
+        "description": "Основное здание музея науки."
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "orbit",
+        "id": "orbit-point",
+        "name": "1 этаж",
+        "level": "2",
+        "parentHall": "orbit-building",
+        "sortOrder": 11,
+        "description": "Выставочный зал и лекторий."
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "orbit",
+        "id": "orbit-space",
+        "name": "Зал космоса",
+        "level": "3",
+        "parentHall": "orbit-point",
+        "sortOrder": 12,
+        "description": "Экспозиция о наблюдениях с Земли и устройстве космических миссий."
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "orbit",
+        "id": "orbit-lecture",
+        "name": "Лекторий",
+        "level": "3",
+        "parentHall": "orbit-point",
+        "sortOrder": 13,
+        "description": "Экран с программой, видеоматериалами и звуковыми фрагментами."
+      }
+    ],
+    "themes": [
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "city",
+        "id": "day",
+        "name": "Музейная светлая",
+        "slug": "museum-light",
+        "appearance": "light",
+        "colors": {
+          "primary": "#296fe8",
+          "background": "#edf3ff",
+          "foreground": "#152039",
+          "card": "#ffffff",
+          "border": "#cdd8e8"
+        },
+        "fonts": [
+          {
+            "id": "day-font",
+            "file": "museum-font",
+            "slug": "montserrat-museum",
+            "appliesTo": [
+              "screensaver_title",
+              "showcase_title"
+            ]
+          }
+        ],
+        "fontFamily": "montserrat-museum",
+        "radius": 0.75
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "city",
+        "id": "night",
+        "name": "Вечерняя витрина",
+        "slug": "museum-dark",
+        "appearance": "dark",
+        "colors": {
+          "primary": "#6653dc",
+          "background": "#161f39",
+          "foreground": "#ffffff",
+          "card": "#273356",
+          "primaryForeground": "#ffffff"
+        },
+        "gradient": {
+          "from": "#161f39",
+          "to": "#303359",
+          "angle": 145
+        },
+        "radius": 0.65
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "city",
+        "id": "linen",
+        "name": "Ткань и узор",
+        "slug": "textile-collection",
+        "appearance": "light",
+        "colors": {
+          "primary": "#843b2c",
+          "background": "#f2ede3",
+          "foreground": "#33281f",
+          "card": "#fff9ee",
+          "border": "#cbaf91"
+        },
+        "radius": 0.55
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "orbit",
+        "id": "orbit-night",
+        "name": "Ночное небо",
+        "slug": "orbit-night",
+        "appearance": "dark",
+        "colors": {
+          "primary": "#435de6",
+          "background": "#121c38",
+          "foreground": "#f1f4ff",
+          "card": "#253458"
+        },
+        "gradient": {
+          "from": "#111a35",
+          "to": "#29406e",
+          "angle": 155
+        },
+        "radius": 0.8
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "orbit",
+        "id": "orbit-light",
+        "name": "Научная лаборатория",
+        "slug": "orbit-light",
+        "appearance": "light",
+        "colors": {
+          "primary": "#23696c",
+          "background": "#e9f3f5",
+          "foreground": "#1f3437",
+          "card": "#ffffff"
+        },
+        "radius": 0.6
+      }
+    ],
+    "packages": [
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "city",
+        "id": "navigation",
+        "name": "Навигация по музею",
+        "screensaver": {
+          "enabled": true,
+          "title": "Музей истории города",
+          "subtitle": "План залов и маршруты",
+          "media": [
+            "guide"
+          ],
+          "showStartButton": true,
+          "startButtonText": "Посмотреть карту"
+        },
+        "menuItems": [
+          {
+            "id": "map",
+            "itemId": "map",
+            "title": "Где находятся залы",
+            "thumbnail": "guide",
+            "contentType": "showcase",
+            "detailBlocks": [
+              {
+                "id": "map-text",
+                "blockType": "text-block",
+                "blockId": "map-text",
+                "richText": "На первом этаже расположены кассы и зал истории. На втором находятся временная выставка и открытая мастерская."
+              }
+            ]
+          },
+          {
+            "id": "visit",
+            "itemId": "visit",
+            "title": "Семейный маршрут",
+            "thumbnail": "hall",
+            "contentType": "showcase",
+            "detailBlocks": [
+              {
+                "id": "visit-text",
+                "blockType": "text-block",
+                "blockId": "visit-text",
+                "richText": "Начните с зала истории, затем поднимитесь на выставку тканей. По пути найдите карманные часы, письменный прибор и платок с цветочным узором."
+              }
+            ]
+          },
+          {
+            "id": "museum-intro",
+            "itemId": "museum-intro",
+            "title": "Как устроена экспозиция",
+            "thumbnail": "gallery",
+            "contentType": "article",
+            "article": "article-tour"
+          }
+        ],
+        "menuSettings": {
+          "title": "План визита"
+        },
+        "playlist": {
+          "items": [
+            "guide",
+            "gallery",
+            "exhibition-cover"
+          ],
+          "autoAdvanceDelaySeconds": 7
+        }
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "city",
+        "id": "chronicle",
+        "name": "Город и люди",
+        "screensaver": {
+          "enabled": true,
+          "title": "Город и люди",
+          "subtitle": "Повседневная жизнь в предметах",
+          "media": [
+            "gallery"
+          ],
+          "showStartButton": true,
+          "startButtonText": "Открыть витрину"
+        },
+        "menuItems": [
+          {
+            "id": "objects",
+            "itemId": "objects",
+            "title": "Предметы повседневной жизни",
+            "thumbnail": "watch",
+            "contentType": "showcase",
+            "subtitle": "Два предмета из коллекции",
+            "showcaseItems": [
+              {
+                "id": "pocket-watch-card",
+                "title": "Карманные часы",
+                "description": "Рассмотрите циферблат и крепление для цепочки. Сравните этот предмет с тем, как вы узнаёте время сегодня.",
+                "image": "watch",
+                "metadata": "Карманные часы · предмет повседневной жизни"
+              },
+              {
+                "id": "writing-card",
+                "title": "Письменный прибор",
+                "description": "Посмотрите, какие элементы прибора требовались для письма чернилами и ухода за пером.",
+                "image": "writing",
+                "metadata": "Письменный прибор · школьные и домашние принадлежности"
+              }
+            ],
+            "detailBlocks": [
+              {
+                "id": "objects-intro",
+                "blockType": "text-block",
+                "blockId": "objects-intro",
+                "richText": "Выберите предмет, чтобы рассмотреть детали и прочитать его описание."
+              }
+            ]
+          },
+          {
+            "id": "montage-city",
+            "itemId": "montage-city",
+            "title": "Коллекция за 18 секунд",
+            "thumbnail": "writing",
+            "contentType": "video",
+            "subtitle": "Короткий видеомаршрут",
+            "video": [
+              "collection-film"
+            ]
+          },
+          {
+            "id": "keeper",
+            "itemId": "keeper",
+            "title": "Один день хранителя",
+            "thumbnail": "desk",
+            "contentType": "article",
+            "article": "article-keeper"
+          }
+        ],
+        "catalogLayout": {
+          "tabs": [
+            {
+              "id": "city-collection-tab",
+              "title": "Коллекция",
+              "rows": [
+                {
+                  "items": [
+                    "objects",
+                    "montage-city"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "city-work-tab",
+              "title": "За кулисами",
+              "rows": [
+                {
+                  "items": [
+                    "keeper"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "menuSettings": {
+          "title": "Истории из музейных фондов"
+        },
+        "guideContent": {
+          "items": [
+            "watch",
+            "writing",
+            "collection-film"
+          ]
+        }
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "city",
+        "id": "exhibitions",
+        "name": "Афиша выставок",
+        "screensaver": {
+          "enabled": true,
+          "title": "Ткань и узор",
+          "subtitle": "Временная выставка на втором этаже",
+          "media": [
+            "exhibition-cover"
+          ],
+          "showStartButton": true,
+          "startButtonText": "Посмотреть выставку"
+        },
+        "menuItems": [
+          {
+            "id": "textile",
+            "itemId": "textile",
+            "title": "Платок с цветочным узором",
+            "thumbnail": "shawl",
+            "contentType": "showcase",
+            "subtitle": "Рассмотрите орнамент крупным планом",
+            "detailBlocks": [
+              {
+                "id": "shawl-full",
+                "blockType": "image-block",
+                "blockId": "shawl-full",
+                "image": "shawl",
+                "caption": "Цветочный мотив и кайма платка"
+              },
+              {
+                "id": "shawl-note",
+                "blockType": "text-block",
+                "blockId": "shawl-note",
+                "richText": "Сравните рисунок в центре и по краю. Посчитайте, сколько раз повторяется главный мотив."
+              }
+            ]
+          },
+          {
+            "id": "fabric",
+            "itemId": "fabric",
+            "title": "Как рассматривать ткань",
+            "thumbnail": "exhibition-cover",
+            "contentType": "article",
+            "article": "article-fabric"
+          }
+        ],
+        "playlist": {
+          "items": [
+            "exhibition-cover",
+            "shawl",
+            "collection-film"
+          ],
+          "autoAdvanceDelaySeconds": 6
+        },
+        "guideContent": {
+          "items": [
+            "shawl",
+            "writing"
+          ]
+        }
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "city",
+        "id": "collection-trail",
+        "name": "Коллекция в деталях",
+        "screensaver": {
+          "enabled": true,
+          "title": "Коллекция в деталях",
+          "subtitle": "Видеомаршрут и музыкальная пауза",
+          "media": [
+            "gallery"
+          ],
+          "showStartButton": true,
+          "startButtonText": "Начать просмотр"
+        },
+        "menuItems": [
+          {
+            "id": "detail-video",
+            "itemId": "detail-video",
+            "title": "Три предмета за 18 секунд",
+            "thumbnail": "watch",
+            "contentType": "video",
+            "video": [
+              "collection-film"
+            ]
+          },
+          {
+            "id": "detail-article",
+            "itemId": "detail-article",
+            "title": "Как готовят выставку",
+            "thumbnail": "desk",
+            "contentType": "article",
+            "article": "article-keeper"
+          }
+        ],
+        "playlist": {
+          "items": [
+            "collection-film",
+            "piano",
+            "writing"
+          ],
+          "autoAdvanceDelaySeconds": 4
+        },
+        "guideContent": {
+          "items": [
+            "collection-film",
+            "piano"
+          ]
+        }
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "city",
+        "id": "collection-game",
+        "name": "Узнай предмет",
+        "screensaver": {
+          "enabled": true,
+          "title": "Узнай предмет",
+          "subtitle": "Рассмотрите детали и выберите экспонат",
+          "media": [
+            "watch"
+          ],
+          "showStartButton": true,
+          "startButtonText": "К заданию"
+        },
+        "games": {
+          "enabled": true,
+          "structureJson": {
+            "items": [
+              "find-watch",
+              "find-writing",
+              "find-shawl"
+            ]
+          },
+          "objects": [
+            {
+              "id": "game-watch",
+              "objectId": "find-watch",
+              "objectType": "freeform",
+              "title": "Карманные часы",
+              "author": "Команда музея",
+              "difficulty": "easy",
+              "image": "watch",
+              "description": "Найдите предмет с циферблатом и креплением для цепочки.",
+              "metadata": {
+                "answer": "Часы"
+              },
+              "isActive": true
+            },
+            {
+              "id": "game-writing",
+              "objectId": "find-writing",
+              "objectType": "freeform",
+              "title": "Письменный прибор",
+              "author": "Команда музея",
+              "difficulty": "easy",
+              "image": "writing",
+              "description": "Найдите предметы, которые использовали для письма чернилами.",
+              "metadata": {
+                "answer": "Письменный прибор"
+              },
+              "isActive": true
+            },
+            {
+              "id": "game-shawl",
+              "objectId": "find-shawl",
+              "objectType": "freeform",
+              "title": "Цветочный узор",
+              "author": "Команда музея",
+              "difficulty": "hard",
+              "image": "shawl",
+              "description": "Найдите повторяющийся цветок в центре платка.",
+              "isActive": true
+            }
+          ]
+        }
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "orbit",
+        "id": "orbit-browse",
+        "name": "Наблюдаем космос",
+        "screensaver": {
+          "enabled": true,
+          "title": "Наблюдаем космос",
+          "subtitle": "Выставка музея науки «Орбита»",
+          "media": [
+            "orbit-hall"
+          ],
+          "showStartButton": true,
+          "startButtonText": "Открыть витрину"
+        },
+        "menuItems": [
+          {
+            "id": "orbit-look",
+            "itemId": "orbit-look",
+            "title": "От наблюдения к открытию",
+            "thumbnail": "orbit-hall",
+            "contentType": "article",
+            "article": "article-observation"
+          },
+          {
+            "id": "orbit-listen",
+            "itemId": "orbit-listen",
+            "title": "Что слышно на старте",
+            "thumbnail": "orbit-hall",
+            "contentType": "article",
+            "article": "article-launch"
+          },
+          {
+            "id": "orbit-map",
+            "itemId": "orbit-map",
+            "title": "Где проходит лекция",
+            "thumbnail": "orbit-route",
+            "contentType": "showcase",
+            "detailBlocks": [
+              {
+                "id": "orbit-map-text",
+                "blockType": "text-block",
+                "blockId": "orbit-map-text",
+                "richText": "Лекторий расположен рядом с залом космоса на первом этаже. Перед началом занятия можно послушать звуковой фрагмент запуска на экране у входа."
+              }
+            ]
+          }
+        ],
+        "guideContent": {
+          "items": [
+            "orbit-sound",
+            "orbit-hall"
+          ]
+        }
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "orbit",
+        "id": "orbit-loop",
+        "name": "Программа лектория",
+        "screensaver": {
+          "enabled": true,
+          "title": "Программа лектория",
+          "subtitle": "Маршрут выставки и звуковой фрагмент",
+          "media": [
+            "orbit-hall"
+          ],
+          "showStartButton": true,
+          "startButtonText": "Начать просмотр"
+        },
+        "playlist": {
+          "items": [
+            "orbit-hall",
+            "orbit-sound",
+            "orbit-route"
+          ],
+          "autoAdvanceDelaySeconds": 7
+        },
+        "guideContent": {
+          "items": [
+            "orbit-sound"
+          ]
+        }
+      }
+    ],
+    "media": [
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "city",
+        "id": "hall",
+        "title": "Интерактивная витрина",
+        "filename": "interactive-display.webp",
+        "description": "Общий вид киоска в экспозиции.",
+        "asset": "hall",
+        "mimeType": "image/webp",
+        "filesize": 65496,
+        "width": 1220,
+        "height": 813
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "city",
+        "id": "guide",
+        "title": "Экскурсия по музею",
+        "filename": "museum-tour.webp",
+        "description": "Обложка для материалов о маршруте по музею.",
+        "asset": "guide",
+        "mimeType": "image/webp",
+        "filesize": 20984,
+        "width": 720,
+        "height": 480
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "city",
+        "id": "desk",
+        "title": "Работа с экспозицией",
+        "filename": "exhibition-desk.webp",
+        "description": "Обложка статьи о подготовке выставки.",
+        "asset": "desk",
+        "mimeType": "image/webp",
+        "filesize": 22486,
+        "width": 720,
+        "height": 480
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "city",
+        "id": "gallery",
+        "title": "Зал музейной коллекции",
+        "filename": "museum-collection.webp",
+        "description": "Общий вид зала постоянной экспозиции.",
+        "asset": "gallery",
+        "mimeType": "image/webp",
+        "filesize": 27210,
+        "width": 960,
+        "height": 540
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "city",
+        "id": "watch",
+        "title": "Карманные часы",
+        "filename": "pocket-watch.webp",
+        "description": "Изображение для карточки предмета и игрового задания.",
+        "asset": "watch",
+        "mimeType": "image/webp",
+        "filesize": 39812,
+        "width": 960,
+        "height": 540
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "city",
+        "id": "writing",
+        "title": "Письменный прибор",
+        "filename": "writing-instrument.webp",
+        "description": "Деталь музейной коллекции для витрины.",
+        "asset": "writing",
+        "mimeType": "image/webp",
+        "filesize": 50172,
+        "width": 960,
+        "height": 540
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "city",
+        "id": "shawl",
+        "title": "Платок с цветочным узором",
+        "filename": "floral-shawl.webp",
+        "description": "Изображение ткани для тематической выставки.",
+        "asset": "shawl",
+        "mimeType": "image/webp",
+        "filesize": 294942,
+        "width": 960,
+        "height": 960
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "city",
+        "id": "exhibition-cover",
+        "title": "Текстильная выставка",
+        "filename": "textile-exhibition.webp",
+        "description": "Обложка афиши временной выставки.",
+        "asset": "exhibition",
+        "mimeType": "image/webp",
+        "filesize": 50508,
+        "width": 960,
+        "height": 540
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "city",
+        "id": "collection-film",
+        "title": "Коллекция за 18 секунд",
+        "filename": "collection-details.mp4",
+        "description": "Видеоряд с тремя предметами и музыкальным сопровождением.",
+        "asset": "montage",
+        "mimeType": "video/mp4",
+        "filesize": 290417,
+        "width": 640,
+        "height": 360,
+        "durationSeconds": 18,
+        "subtitles": [
+          {
+            "id": "montage-ru",
+            "locale": "ru",
+            "srtFile": "collection-captions"
+          }
+        ]
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "city",
+        "id": "piano",
+        "title": "Музыкальная пауза",
+        "filename": "piano-excerpt.mp3",
+        "description": "Короткий фортепианный фрагмент для плейлиста.",
+        "asset": "music",
+        "mimeType": "audio/mpeg",
+        "filesize": 78436,
+        "durationSeconds": 13
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "city",
+        "id": "collection-captions",
+        "title": "Подписи к ролику",
+        "filename": "collection-ru.srt",
+        "description": "Русские субтитры к ролику «Коллекция за 18 секунд».",
+        "asset": "captions",
+        "mimeType": "application/x-subrip",
+        "filesize": 208
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "city",
+        "id": "museum-font",
+        "title": "Montserrat Medium",
+        "filename": "montserrat-medium-cyrillic.woff2",
+        "description": "Шрифт для заголовков светлой темы.",
+        "asset": "font",
+        "mimeType": "font/woff2",
+        "filesize": 11128
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "orbit",
+        "id": "orbit-hall",
+        "title": "Зал космоса",
+        "filename": "orbit-gallery.webp",
+        "description": "Обложка выставочного зала музея науки.",
+        "asset": "science",
+        "mimeType": "image/webp",
+        "filesize": 39082,
+        "width": 960,
+        "height": 540
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "orbit",
+        "id": "orbit-sound",
+        "title": "Запуск Artemis · звуковой фрагмент",
+        "filename": "artemis-launch-excerpt.mp3",
+        "description": "Короткий фрагмент звука для прослушивания на киоске.",
+        "asset": "launch",
+        "mimeType": "audio/mpeg",
+        "filesize": 96531,
+        "durationSeconds": 16
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "orbit",
+        "id": "orbit-route",
+        "title": "Маршрут по научному музею",
+        "filename": "science-route.webp",
+        "description": "Обложка страницы с маршрутом от входа до лектория.",
+        "asset": "guide",
+        "mimeType": "image/webp",
+        "filesize": 20984,
+        "width": 720,
+        "height": 480
+      }
+    ],
+    "kiosks": [
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "city",
+        "id": "screen-entry",
+        "name": "Приветственный экран",
+        "slug": "screen-entry",
+        "hall": "entry",
+        "mode": "loop",
+        "contentPackage": "navigation",
+        "theme": "night",
+        "demoStatus": "online",
+        "display": {
+          "orientation": "portrait",
+          "resolution": "1080x1920",
+          "diagonal": 43
+        },
+        "settings": {
+          "volume": 35,
+          "idleTimeoutSeconds": 120,
+          "inactivityWarningDurationSeconds": 12
+        },
+        "localization": {
+          "availableLocales": [
+            "ru",
+            "en"
+          ],
+          "defaultLocale": "ru",
+          "allowVisitorSwitch": true
+        },
+        "state": {
+          "status": "online",
+          "lastHeartbeat": "2026-11-30T07:38:09.760Z",
+          "syncStatus": "synced",
+          "contentVersion": "1",
+          "lastSyncAt": "2026-11-30T07:21:09.760Z"
+        },
+        "power": {
+          "desiredPowerState": "on"
+        },
+        "playbackState": {
+          "status": "playing",
+          "currentLocale": "ru"
+        },
+        "diagnostics": {
+          "appVersion": "1.8.2",
+          "diskFreeGB": 64,
+          "uptimeSeconds": 14280
+        },
+        "description": "Вертикальный экран рядом с кассами.",
+        "includeInPowerOn": true,
+        "includeInPowerOff": true
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "city",
+        "id": "map-entry",
+        "name": "Интерактивная карта",
+        "slug": "map-entry",
+        "hall": "entry",
+        "mode": "browse",
+        "contentPackage": "navigation",
+        "theme": "day",
+        "demoStatus": "online",
+        "display": {
+          "orientation": "landscape",
+          "resolution": "1920x1080",
+          "diagonal": 55
+        },
+        "settings": {
+          "volume": 60,
+          "idleTimeoutSeconds": 120,
+          "inactivityWarningDurationSeconds": 12
+        },
+        "localization": {
+          "availableLocales": [
+            "ru",
+            "en"
+          ],
+          "defaultLocale": "ru",
+          "allowVisitorSwitch": true
+        },
+        "state": {
+          "status": "online",
+          "lastHeartbeat": "2026-11-30T07:38:09.760Z",
+          "syncStatus": "synced",
+          "contentVersion": "1",
+          "lastSyncAt": "2026-11-30T07:21:09.760Z"
+        },
+        "power": {
+          "desiredPowerState": "on"
+        },
+        "playbackState": {
+          "status": "screensaver",
+          "currentLocale": "ru"
+        },
+        "diagnostics": {
+          "appVersion": "1.8.2",
+          "diskFreeGB": 64,
+          "uptimeSeconds": 14280
+        },
+        "description": "Сенсорный киоск у стойки администратора.",
+        "includeInPowerOn": true,
+        "includeInPowerOff": true
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "city",
+        "id": "city-history",
+        "name": "Городская хроника",
+        "slug": "city-history",
+        "hall": "history",
+        "mode": "browse",
+        "contentPackage": "chronicle",
+        "theme": "day",
+        "demoStatus": "online",
+        "display": {
+          "orientation": "landscape",
+          "resolution": "1920x1080",
+          "diagonal": 55
+        },
+        "settings": {
+          "volume": 60,
+          "idleTimeoutSeconds": 120,
+          "inactivityWarningDurationSeconds": 12
+        },
+        "localization": {
+          "availableLocales": [
+            "ru",
+            "en"
+          ],
+          "defaultLocale": "ru",
+          "allowVisitorSwitch": true
+        },
+        "state": {
+          "status": "online",
+          "lastHeartbeat": "2026-11-30T07:38:09.760Z",
+          "syncStatus": "synced",
+          "contentVersion": "1",
+          "lastSyncAt": "2026-11-30T07:21:09.760Z"
+        },
+        "power": {
+          "desiredPowerState": "on"
+        },
+        "playbackState": {
+          "status": "screensaver",
+          "currentLocale": "ru"
+        },
+        "diagnostics": {
+          "appVersion": "1.8.2",
+          "diskFreeGB": 64,
+          "uptimeSeconds": 14280
+        },
+        "description": "Киоск с карточками музейных предметов и видеомаршрутом.",
+        "includeInPowerOn": true,
+        "includeInPowerOff": true
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "city",
+        "id": "photo-history",
+        "name": "Фотоархив",
+        "slug": "photo-history",
+        "hall": "history",
+        "mode": "browse",
+        "contentPackage": "chronicle",
+        "theme": "day",
+        "demoStatus": "sw-off",
+        "display": {
+          "orientation": "landscape",
+          "resolution": "1920x1080",
+          "diagonal": 55
+        },
+        "settings": {
+          "volume": 60,
+          "idleTimeoutSeconds": 120,
+          "inactivityWarningDurationSeconds": 12
+        },
+        "localization": {
+          "availableLocales": [
+            "ru",
+            "en"
+          ],
+          "defaultLocale": "ru",
+          "allowVisitorSwitch": true
+        },
+        "state": {
+          "status": "offline",
+          "lastHeartbeat": "2026-11-30T07:38:09.760Z",
+          "syncStatus": "pending",
+          "contentVersion": "1",
+          "lastSyncAt": "2026-11-30T07:21:09.760Z"
+        },
+        "power": {
+          "desiredPowerState": "on"
+        },
+        "playbackState": {
+          "status": "screensaver",
+          "currentLocale": "ru"
+        },
+        "diagnostics": {
+          "appVersion": "1.8.2",
+          "diskFreeGB": 64,
+          "uptimeSeconds": 14280
+        },
+        "description": "Экран в конце постоянной экспозиции.",
+        "includeInPowerOn": true,
+        "includeInPowerOff": true
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "city",
+        "id": "collection-station",
+        "name": "Видеомаршрут коллекции",
+        "slug": "collection-station",
+        "hall": "history",
+        "mode": "loop",
+        "contentPackage": "collection-trail",
+        "theme": "night",
+        "demoStatus": "online",
+        "display": {
+          "orientation": "portrait",
+          "resolution": "1080x1920",
+          "diagonal": 43
+        },
+        "settings": {
+          "volume": 35,
+          "idleTimeoutSeconds": 120,
+          "inactivityWarningDurationSeconds": 12
+        },
+        "localization": {
+          "availableLocales": [
+            "ru",
+            "en"
+          ],
+          "defaultLocale": "ru",
+          "allowVisitorSwitch": true
+        },
+        "state": {
+          "status": "online",
+          "lastHeartbeat": "2026-11-30T07:38:09.760Z",
+          "syncStatus": "synced",
+          "contentVersion": "1",
+          "lastSyncAt": "2026-11-30T07:21:09.760Z"
+        },
+        "power": {
+          "desiredPowerState": "on"
+        },
+        "playbackState": {
+          "status": "playing",
+          "currentLocale": "ru"
+        },
+        "diagnostics": {
+          "appVersion": "1.8.2",
+          "diskFreeGB": 64,
+          "uptimeSeconds": 14280
+        },
+        "includeInPowerOn": true,
+        "includeInPowerOff": true
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "city",
+        "id": "exhibition-screen",
+        "name": "Экран выставок",
+        "slug": "exhibition-screen",
+        "hall": "special",
+        "mode": "loop",
+        "contentPackage": "exhibitions",
+        "theme": "linen",
+        "demoStatus": "error",
+        "display": {
+          "orientation": "portrait",
+          "resolution": "1080x1920",
+          "diagonal": 43
+        },
+        "settings": {
+          "volume": 35,
+          "idleTimeoutSeconds": 120,
+          "inactivityWarningDurationSeconds": 12
+        },
+        "localization": {
+          "availableLocales": [
+            "ru",
+            "en"
+          ],
+          "defaultLocale": "ru",
+          "allowVisitorSwitch": true
+        },
+        "state": {
+          "status": "error",
+          "lastHeartbeat": "2026-11-30T07:22:09.760Z",
+          "syncStatus": "error",
+          "contentVersion": "1",
+          "lastSyncAt": "2026-11-30T07:21:09.760Z"
+        },
+        "power": {
+          "desiredPowerState": "on"
+        },
+        "playbackState": {
+          "status": "screensaver",
+          "currentLocale": "ru"
+        },
+        "diagnostics": {
+          "appVersion": "1.8.2",
+          "diskFreeGB": 64,
+          "uptimeSeconds": 14280
+        },
+        "demoIssue": "Не удалось запустить показ",
+        "includeInPowerOn": true,
+        "includeInPowerOff": true
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "city",
+        "id": "exhibition-kiosk",
+        "name": "Терминал выставок",
+        "slug": "exhibition-kiosk",
+        "hall": "special",
+        "mode": "browse",
+        "contentPackage": "exhibitions",
+        "theme": "linen",
+        "demoStatus": "off",
+        "display": {
+          "orientation": "landscape",
+          "resolution": "1920x1080",
+          "diagonal": 55
+        },
+        "settings": {
+          "volume": 60,
+          "idleTimeoutSeconds": 120,
+          "inactivityWarningDurationSeconds": 12
+        },
+        "localization": {
+          "availableLocales": [
+            "ru",
+            "en"
+          ],
+          "defaultLocale": "ru",
+          "allowVisitorSwitch": true
+        },
+        "state": {
+          "status": "offline",
+          "lastHeartbeat": "2026-11-30T07:38:09.760Z",
+          "syncStatus": "pending",
+          "contentVersion": "1",
+          "lastSyncAt": "2026-11-30T07:21:09.760Z"
+        },
+        "power": {
+          "desiredPowerState": "off"
+        },
+        "playbackState": {
+          "status": "screensaver",
+          "currentLocale": "ru"
+        },
+        "diagnostics": {
+          "appVersion": "1.8.2",
+          "diskFreeGB": 64,
+          "uptimeSeconds": 14280
+        },
+        "includeInPowerOn": true,
+        "includeInPowerOff": true
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "city",
+        "id": "collection-quiz",
+        "name": "Игровой киоск",
+        "slug": "collection-quiz",
+        "hall": "special",
+        "mode": "game",
+        "contentPackage": "collection-game",
+        "theme": "linen",
+        "demoStatus": "online",
+        "display": {
+          "orientation": "landscape",
+          "resolution": "1920x1080",
+          "diagonal": 55
+        },
+        "settings": {
+          "volume": 60,
+          "idleTimeoutSeconds": 120,
+          "inactivityWarningDurationSeconds": 12
+        },
+        "localization": {
+          "availableLocales": [
+            "ru",
+            "en"
+          ],
+          "defaultLocale": "ru",
+          "allowVisitorSwitch": true
+        },
+        "state": {
+          "status": "online",
+          "lastHeartbeat": "2026-11-30T07:38:09.760Z",
+          "syncStatus": "synced",
+          "contentVersion": "1",
+          "lastSyncAt": "2026-11-30T07:21:09.760Z"
+        },
+        "power": {
+          "desiredPowerState": "on"
+        },
+        "playbackState": {
+          "status": "screensaver",
+          "currentLocale": "ru"
+        },
+        "diagnostics": {
+          "appVersion": "1.8.2",
+          "diskFreeGB": 64,
+          "uptimeSeconds": 14280
+        },
+        "includeInPowerOn": true,
+        "includeInPowerOff": true
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "city",
+        "id": "workshop-screen",
+        "name": "Экран мастерской",
+        "slug": "workshop-screen",
+        "hall": "workshop",
+        "mode": "loop",
+        "contentPackage": "collection-trail",
+        "theme": "night",
+        "demoStatus": "offline",
+        "display": {
+          "orientation": "portrait",
+          "resolution": "1080x1920",
+          "diagonal": 43
+        },
+        "settings": {
+          "volume": 35,
+          "idleTimeoutSeconds": 120,
+          "inactivityWarningDurationSeconds": 12
+        },
+        "localization": {
+          "availableLocales": [
+            "ru",
+            "en"
+          ],
+          "defaultLocale": "ru",
+          "allowVisitorSwitch": true
+        },
+        "state": {
+          "status": "offline",
+          "lastHeartbeat": "2026-11-30T06:01:09.760Z",
+          "syncStatus": "pending",
+          "contentVersion": "1",
+          "lastSyncAt": "2026-11-30T07:21:09.760Z"
+        },
+        "power": {
+          "desiredPowerState": "on"
+        },
+        "playbackState": {
+          "status": "screensaver",
+          "currentLocale": "ru"
+        },
+        "diagnostics": {
+          "appVersion": "1.8.2",
+          "diskFreeGB": 64,
+          "uptimeSeconds": 14280
+        },
+        "demoIssue": "Последняя связь больше часа назад",
+        "includeInPowerOn": true,
+        "includeInPowerOff": true
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "orbit",
+        "id": "orbit-zone",
+        "name": "Навигатор по космосу",
+        "slug": "orbit-zone",
+        "hall": "orbit-space",
+        "mode": "browse",
+        "contentPackage": "orbit-browse",
+        "theme": "orbit-night",
+        "demoStatus": "online",
+        "display": {
+          "orientation": "landscape",
+          "resolution": "1920x1080",
+          "diagonal": 55
+        },
+        "settings": {
+          "volume": 60,
+          "idleTimeoutSeconds": 120,
+          "inactivityWarningDurationSeconds": 12
+        },
+        "localization": {
+          "availableLocales": [
+            "ru",
+            "en"
+          ],
+          "defaultLocale": "ru",
+          "allowVisitorSwitch": true
+        },
+        "state": {
+          "status": "online",
+          "lastHeartbeat": "2026-11-30T07:38:09.760Z",
+          "syncStatus": "synced",
+          "contentVersion": "1",
+          "lastSyncAt": "2026-11-30T07:21:09.760Z"
+        },
+        "power": {
+          "desiredPowerState": "on"
+        },
+        "playbackState": {
+          "status": "screensaver",
+          "currentLocale": "ru"
+        },
+        "diagnostics": {
+          "appVersion": "1.8.2",
+          "diskFreeGB": 64,
+          "uptimeSeconds": 14280
+        },
+        "includeInPowerOn": true,
+        "includeInPowerOff": true
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "orbit",
+        "id": "orbit-media",
+        "name": "Экран наблюдений",
+        "slug": "orbit-media",
+        "hall": "orbit-space",
+        "mode": "browse",
+        "contentPackage": "orbit-browse",
+        "theme": "orbit-light",
+        "demoStatus": "updating",
+        "display": {
+          "orientation": "landscape",
+          "resolution": "1920x1080",
+          "diagonal": 55
+        },
+        "settings": {
+          "volume": 60,
+          "idleTimeoutSeconds": 120,
+          "inactivityWarningDurationSeconds": 12
+        },
+        "localization": {
+          "availableLocales": [
+            "ru",
+            "en"
+          ],
+          "defaultLocale": "ru",
+          "allowVisitorSwitch": true
+        },
+        "state": {
+          "status": "updating",
+          "lastHeartbeat": "2026-11-30T07:38:09.760Z",
+          "syncStatus": "pending",
+          "contentVersion": "1",
+          "lastSyncAt": "2026-11-30T07:21:09.760Z"
+        },
+        "power": {
+          "desiredPowerState": "on"
+        },
+        "playbackState": {
+          "status": "screensaver",
+          "currentLocale": "ru"
+        },
+        "diagnostics": {
+          "appVersion": "1.8.2",
+          "diskFreeGB": 64,
+          "uptimeSeconds": 14280
+        },
+        "includeInPowerOn": true,
+        "includeInPowerOff": true
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "orbit",
+        "id": "orbit-talks",
+        "name": "Экран лектория",
+        "slug": "orbit-talks",
+        "hall": "orbit-lecture",
+        "mode": "loop",
+        "contentPackage": "orbit-loop",
+        "theme": "orbit-night",
+        "demoStatus": "online",
+        "display": {
+          "orientation": "portrait",
+          "resolution": "1080x1920",
+          "diagonal": 43
+        },
+        "settings": {
+          "volume": 35,
+          "idleTimeoutSeconds": 120,
+          "inactivityWarningDurationSeconds": 12
+        },
+        "localization": {
+          "availableLocales": [
+            "ru",
+            "en"
+          ],
+          "defaultLocale": "ru",
+          "allowVisitorSwitch": true
+        },
+        "state": {
+          "status": "online",
+          "lastHeartbeat": "2026-11-30T07:38:09.760Z",
+          "syncStatus": "synced",
+          "contentVersion": "1",
+          "lastSyncAt": "2026-11-30T07:21:09.760Z"
+        },
+        "power": {
+          "desiredPowerState": "on"
+        },
+        "playbackState": {
+          "status": "playing",
+          "currentLocale": "ru"
+        },
+        "diagnostics": {
+          "appVersion": "1.8.2",
+          "diskFreeGB": 64,
+          "uptimeSeconds": 14280
+        },
+        "includeInPowerOn": true,
+        "includeInPowerOff": true
+      }
+    ],
+    "articles": [
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "city",
+        "id": "article-tour",
+        "title": "Как устроена экспозиция",
+        "content": "Экспозиция начинается с предметов повседневной жизни. Вместе они показывают, как менялись привычки горожан, их работа и досуг.\n\nВ зале истории сравните часы и письменные принадлежности. На втором этаже загляните на временную выставку и в открытую мастерскую.",
+        "inlineMedia": [
+          {
+            "id": "article-tour-media-0",
+            "media": "gallery",
+            "position": 0,
+            "caption": "Зал музейной коллекции"
+          }
+        ]
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "city",
+        "id": "article-keeper",
+        "title": "Один день хранителя",
+        "content": "Утро хранителя начинается с обхода витрин. После проверки экспозиции он сравнивает состояние предметов с предыдущими записями и готовит материалы для школьной группы.\n\nФотографии и описания помогают заметить небольшие изменения и выбрать подходящий способ хранения.",
+        "inlineMedia": [
+          {
+            "id": "article-keeper-media-0",
+            "media": "desk",
+            "position": 0,
+            "caption": "Работа с экспозицией"
+          }
+        ]
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "city",
+        "id": "article-fabric",
+        "title": "Как рассматривать ткань",
+        "content": "Сначала найдите повторяющийся элемент узора. Затем посмотрите, как меняются его размер и цвет ближе к краю платка.\n\nСравните центральную часть и кайму. Такой порядок помогает увидеть композицию целиком и заметить мелкие детали.",
+        "inlineMedia": [
+          {
+            "id": "article-fabric-media-0",
+            "media": "shawl",
+            "position": 0,
+            "caption": "Фрагмент цветочного орнамента"
+          }
+        ]
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "orbit",
+        "id": "article-observation",
+        "title": "От наблюдения к открытию",
+        "content": "Найдите на карте ночного неба знакомое созвездие. Затем сравните его положение в начале и в конце наблюдения.\n\nВ лектории можно обсудить, почему удобнее записывать время, направление и условия каждого наблюдения.",
+        "inlineMedia": [
+          {
+            "id": "article-observation-media-0",
+            "media": "orbit-hall",
+            "position": 0,
+            "caption": "Зал космоса"
+          }
+        ]
+      },
+      {
+        "createdAt": "2026-11-25T07:39:09.760Z",
+        "updatedAt": "2026-11-30T03:11:09.760Z",
+        "museum": "orbit",
+        "id": "article-launch",
+        "title": "Что слышно на старте",
+        "content": "Во время запуска слышны работа двигателей, переговоры и сигналы. Попробуйте отметить в звуковом фрагменте момент, когда меняется характер шума.\n\nСравните свои наблюдения с тем, что заметил ваш сосед.",
+        "inlineMedia": []
+      }
+    ],
+    "activity": [
+      {
+        "museum": "city",
+        "title": "Контент обновлён",
+        "detail": "Городская хроника",
+        "type": "kiosks",
+        "recordId": "city-history",
+        "time": "2026-11-30T07:21:09.760Z"
+      },
+      {
+        "museum": "city",
+        "title": "Пакет сохранён",
+        "detail": "Коллекция в деталях",
+        "type": "packages",
+        "recordId": "collection-trail",
+        "time": "2026-11-30T07:08:09.760Z"
+      },
+      {
+        "museum": "city",
+        "title": "Загружено видео",
+        "detail": "Коллекция за 18 секунд",
+        "type": "media",
+        "recordId": "collection-film",
+        "time": "2026-11-30T06:54:09.760Z"
+      },
+      {
+        "museum": "city",
+        "title": "Добавлена тема",
+        "detail": "Ткань и узор",
+        "type": "themes",
+        "recordId": "linen",
+        "time": "2026-11-30T06:25:09.760Z"
+      },
+      {
+        "museum": "orbit",
+        "title": "Контент обновлён",
+        "detail": "Экран лектория",
+        "type": "kiosks",
+        "recordId": "orbit-talks",
+        "time": "2026-11-30T07:17:09.760Z"
+      },
+      {
+        "museum": "orbit",
+        "title": "Пакет сохранён",
+        "detail": "Наблюдаем космос",
+        "type": "packages",
+        "recordId": "orbit-browse",
+        "time": "2026-11-30T06:54:09.760Z"
+      },
+      {
+        "museum": "orbit",
+        "title": "Добавлена статья",
+        "detail": "От наблюдения к открытию",
+        "type": "articles",
+        "recordId": "article-observation",
+        "time": "2026-11-30T06:37:09.760Z"
+      }
+    ]
+  },
+  "assetFiles": {
+    "hall": "demo/hall.webp",
+    "guide": "demo/guide.webp",
+    "desk": "demo/desk.webp",
+    "gallery": "demo/gallery.webp",
+    "watch": "demo/watch.webp",
+    "writing": "demo/writing.webp",
+    "shawl": "demo/shawl.webp",
+    "exhibition": "demo/exhibition.webp",
+    "science": "demo/science.webp",
+    "montage": "demo/montage.mp4",
+    "music": "demo/music.mp3",
+    "launch": "demo/launch.mp3",
+    "captions": "demo/captions.srt",
+    "font": "demo/font.woff2"
+  }
+}
